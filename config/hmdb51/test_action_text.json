@@ -1,0 +1,242 @@
+{
+    "fencing": {
+        "entities": [
+            "sword",
+            "fencer's_right_arm",
+            "fencer's_left_hand_grip"
+        ],
+        "sub_actions": {
+            "initiate_sword_position": [
+                0.7,
+                0.05,
+                0.85
+            ],
+            "swing_sword_towards_opponent": [
+                0.95,
+                0.8,
+                0.65
+            ],
+            "follow_through_swing": [
+                0.3,
+                0.25,
+                0.45
+            ]
+        }
+    },
+    "kick": {
+        "entities": [
+            "leg",
+            "foot",
+            "opponent's_chest"
+        ],
+        "sub_actions": {
+            "initiate_kick": [
+                0.6,
+                0.0,
+                0.75
+            ],
+            "execute_kick": [
+                0.9,
+                0.85,
+                0.95
+            ],
+            "complete_kick": [
+                0.2,
+                0.15,
+                0.3
+            ]
+        }
+    },
+    "kick ball": {
+        "entities": [
+            "foot",
+            "ball",
+            "leg"
+        ],
+        "sub_actions": {
+            "initiate_kick": [
+                0.55,
+                0.0,
+                0.7
+            ],
+            "execute_kick": [
+                0.85,
+                0.8,
+                0.9
+            ],
+            "follow_through_kick": [
+                0.25,
+                0.3,
+                0.45
+            ]
+        }
+    },
+    "pick": {
+        "entities": [
+            "finger",
+            "thumb",
+            "object"
+        ],
+        "sub_actions": {
+            "reach_towards_object": [
+                0.7,
+                0.05,
+                0.85
+            ],
+            "grasp_object": [
+                0.95,
+                0.9,
+                0.75
+            ],
+            "lift_object": [
+                0.3,
+                0.25,
+                0.4
+            ]
+        }
+    },
+    "pour": {
+        "entities": [
+            "hand",
+            "jug",
+            "cup"
+        ],
+        "sub_actions": {
+            "hold_jug_over_cup": [
+                0.6,
+                0.0,
+                0.75
+            ],
+            "tilt_jug_to_pour": [
+                0.85,
+                0.8,
+                0.95
+            ],
+            "stop_pouring": [
+                0.25,
+                0.3,
+                0.45
+            ]
+        }
+    },
+    "pushup": {
+        "entities": [
+            "chest",
+            "elbow",
+            "shoulder"
+        ],
+        "sub_actions": {
+            "lower_body_to_floor": [
+                0.7,
+                0.05,
+                0.85
+            ],
+            "push_body_up": [
+                0.95,
+                0.9,
+                0.75
+            ],
+            "hold_at_top": [
+                0.3,
+                0.25,
+                0.4
+            ]
+        }
+    },
+    "run": {
+        "entities": [
+            "ankle",
+            "knee",
+            "hip"
+        ],
+        "sub_actions": {
+            "initiate_run": [
+                0.6,
+                0.0,
+                0.75
+            ],
+            "execute_run": [
+                0.85,
+                0.8,
+                0.95
+            ],
+            "complete_run": [
+                0.25,
+                0.3,
+                0.45
+            ]
+        }
+    },
+    "sit": {
+        "entities": [
+            "buttocks",
+            "left_leg",
+            "right_leg"
+        ],
+        "sub_actions": {
+            "lower_body_to_seat": [
+                0.7,
+                0.05,
+                0.85
+            ],
+            "rest_on_seat": [
+                0.95,
+                0.9,
+                0.75
+            ],
+            "adjust_sit_position": [
+                0.3,
+                0.25,
+                0.4
+            ]
+        }
+    },
+    "smoke": {
+        "entities": [
+            "mouth",
+            "hand",
+            "cigarette"
+        ],
+        "sub_actions": {
+            "take_cigarette_from_hand": [
+                0.6,
+                0.0,
+                0.75
+            ],
+            "place_cigarette_in_mouth": [
+                0.85,
+                0.8,
+                0.95
+            ],
+            "ignite_cigarette": [
+                0.25,
+                0.3,
+                0.45
+            ]
+        }
+    },
+    "talk": {
+        "entities": [
+            "lips",
+            "tongue",
+            "voice_box"
+        ],
+        "sub_actions": {
+            "open_mouth_to_talk": [
+                0.7,
+                0.05,
+                0.85
+            ],
+            "articulate_words": [
+                0.95,
+                0.9,
+                0.75
+            ],
+            "close_mouth": [
+                0.3,
+                0.25,
+                0.4
+            ]
+        }
+    }
+}

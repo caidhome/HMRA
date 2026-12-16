@@ -1,0 +1,290 @@
+{
+  "Twisting (wringing) [something] wet until water comes out": {
+    "entities": [
+      "wet_fabric",
+      "forearm_pronators",
+      "water_droplets"
+    ],
+    "sub_actions": [
+      "grip_wet_fabric_with_palms",
+      "rotate_forearms_in_opposite_directions",
+      "compress_fabric_to_extract_water"
+    ]
+  },
+  "Poking a hole into [something soft]": {
+    "entities": [
+      "pointed_stylus",
+      "soft_foam_target",
+      "index_finger_extensors"
+    ],
+    "sub_actions": [
+      "align_stylus_with_foam_surface",
+      "press_stylus_into_soft_foam",
+      "withdraw_stylus_from_created_cavity"
+    ]
+  },
+  "Pretending to take [something] from [somewhere]": {
+    "entities": [
+      "mimed_object",
+      "grasping_hand",
+      "target_surface"
+    ],
+    "sub_actions": [
+      "extend_grasping_hand_toward_target",
+      "simulate_finger_closure_around_mimed_object",
+      "retract_empty_hand_from_surface"
+    ]
+  },
+  "Putting [something] upright on the table": {
+    "entities": [
+      "cylindrical_object",
+      "tabletop_plane",
+      "wrist_supinators"
+    ],
+    "sub_actions": [
+      "orient_cylindrical_object_vertically",
+      "lower_object_toward_tabletop",
+      "release_grip_to_stabilize_upright_position"
+    ]
+  },
+  "Poking a hole into [some substance]": {
+    "entities": [
+      "rigid_probe",
+      "viscous_substance",
+      "thumb_flexors"
+    ],
+    "sub_actions": [
+      "position_rigid_probe_above_substance",
+      "drive_probe_into_viscous_material",
+      "extract_probe_leaving_void"
+    ]
+  },
+  "Rolling [something] on a flat surface": {
+    "entities": [
+      "spherical_item",
+      "horizontal_plane",
+      "palm_flexors"
+    ],
+    "sub_actions": [
+      "place_spherical_item_on_horizontal_plane",
+      "apply_tangential_force_with_palm",
+      "maintain_contact_while_item_translates"
+    ]
+  },
+  "Poking a stack of [something] so the stack collapses": {
+    "entities": [
+      "stacked_blocks",
+      "protruding_finger",
+      "base_support"
+    ],
+    "sub_actions": [
+      "align_finger_with_stack_midpoint",
+      "thrust_finger_into_stacked_blocks",
+      "observe_blocks_displace_from_base_support"
+    ]
+  },
+  "Twisting [something]": {
+    "entities": [
+      "elongated_object",
+      "bilateral_grip",
+      "shoulder_internal_rotators"
+    ],
+    "sub_actions": [
+      "secure_bilateral_grip_on_elongated_object",
+      "rotate_hands_in_counter_directions",
+      "sustain_torque_until_object_deforms"
+    ]
+  },
+  "[Something] falling like a feather or paper": {
+    "entities": [
+      "paper_sheet",
+      "air_resistance",
+      "floor_surface"
+    ],
+    "sub_actions": [
+      "release_paper_sheet_from_height",
+      "flutter_sheet_edges_against_air_resistance",
+      "settle_sheet_onto_floor_surface"
+    ]
+  },
+  "Putting [something] on the edge of [something] so it is not supported and falls down": {
+    "entities": [
+      "unstable_object",
+      "ledge_boundary",
+      "gravity_vector"
+    ],
+    "sub_actions": [
+      "slide_unstable_object_toward_ledge_boundary",
+      "position_object_past_support_rim",
+      "release_object_to_initiate_descent"
+    ]
+  },
+  "Pushing [something] off of [something]": {
+    "entities": [
+      "displaced_item",
+      "elevated_platform",
+      "palm_pushers"
+    ],
+    "sub_actions": [
+      "contact_displaced_item_with_palm",
+      "apply_horizontal_force_across_platform",
+      "guide_item_over_platform_edge"
+    ]
+  },
+  "Dropping [something] into [something]": {
+    "entities": [
+      "dropped_object",
+      "receptacle_opening",
+      "finger_releasers"
+    ],
+    "sub_actions": [
+      "align_dropped_object_above_receptacle",
+      "open_finger_releasers_to_free_object",
+      "watch_object_descend_into_container"
+    ]
+  },
+  "Letting [something] roll up a slanted surface, so it rolls back down": {
+    "entities": [
+      "spherical_ball",
+      "inclined_plane",
+      "propelling_hand"
+    ],
+    "sub_actions": [
+      "propel_spherical_ball_up_inclined_plane",
+      "decelerate_ball_at_ramp_apex",
+      "track_ball_descending_along_return_path"
+    ]
+  },
+  "Pushing [something] with [something]": {
+    "entities": [
+      "pushing_tool",
+      "target_mass",
+      "wrist_extensors"
+    ],
+    "sub_actions": [
+      "align_pushing_tool_against_target_mass",
+      "extend_wrist_extensors_to_apply_force",
+      "slide_target_mass_across_surface"
+    ]
+  },
+  "Opening [something]": {
+    "entities": [
+      "hinged_lid",
+      "latch_mechanism",
+      "thumb_abductors"
+    ],
+    "sub_actions": [
+      "disengage_latch_mechanism_with_thumb",
+      "pivot_hinged_lid_around_axis",
+      "fully_expose_container_interior"
+    ]
+  },
+  "Putting [something] on a surface": {
+    "entities": [
+      "manipulated_item",
+      "flat_workplane",
+      "digital_pinchers"
+    ],
+    "sub_actions": [
+      "transport_manipulated_item_over_workplane",
+      "lower_item_until_contact_flat_workplane",
+      "relax_digital_pinchers_to_secure_placement"
+    ]
+  },
+  "Taking [something] out of [something]": {
+    "entities": [
+      "enclosed_object",
+      "container_mouth",
+      "grasping_fingers"
+    ],
+    "sub_actions": [
+      "insert_grasping_fingers_into_container_mouth",
+      "secure_enclosed_object_with_fingertips",
+      "extract_object_through_container_mouth"
+    ]
+  },
+  "Spinning [something] that quickly stops spinning": {
+    "entities": [
+      "rotating_disc",
+      "high_friction_surface",
+      "flicking_fingers"
+    ],
+    "sub_actions": [
+      "impart_angular_velocity_with_flicking_fingers",
+      "observe_rotating_disc_on_high_friction_surface",
+      "halt_rotation_due_to_surface_drag"
+    ]
+  },
+  "Unfolding [something]": {
+    "entities": [
+      "creased_material",
+      "fold_lines",
+      "bilateral_hands"
+    ],
+    "sub_actions": [
+      "locate_primary_fold_lines_on_material",
+      "pull_bilateral_hands_apart_along_creases",
+      "flatten_material_to_full_extent"
+    ]
+  },
+  "Moving [something] towards the camera": {
+    "entities": [
+      "proximal_object",
+      "camera_lens",
+      "shoulder_flexors"
+    ],
+    "sub_actions": [
+      "grasp_proximal_object_with_hand",
+      "engage_shoulder_flexors_to_advance_object",
+      "bring_object_into_close_camera_lens_view"
+    ]
+  },
+  "Putting [something] next to [something]": {
+    "entities": [
+      "secondary_item",
+      "primary_reference",
+      "guiding_hand"
+    ],
+    "sub_actions": [
+      "transport_secondary_item_toward_primary_reference",
+      "align_guiding_hand_with_adjacent_zone",
+      "release_secondary_item_beside_primary_reference"
+    ]
+  },
+  "Scooping [something] up with [something]": {
+    "entities": [
+      "concave_utensil",
+      "loose_material",
+      "wrist_supinators"
+    ],
+    "sub_actions": [
+      "tilt_concave_utensil_into_loose_material",
+      "curl_wrist_supinators_to_lift_utensil",
+      "retain_material_within_concave_bowl"
+    ]
+  },
+  "Squeezing [something]": {
+    "entities": [
+      "compressible_target",
+      "palmar_arches",
+      "intrinsic_hand_muscles"
+    ],
+    "sub_actions": [
+      "enclose_compressible_target_with_palmar_arches",
+      "contract_intrinsic_hand_muscles_to_reduce_volume",
+      "maintain_pressure_until_target_deforms"
+    ]
+  },
+  "Failing to put [something] into [something] because [something] does not fit": {
+    "entities": [
+      "oversized_object",
+      "narrow_aperture",
+      "attempting_hand"
+    ],
+    "sub_actions": [
+      "align_oversized_object_with_narrow_aperture",
+      "press_attempting_hand_against_resistant_edges",
+      "withdraw_object_from_failed_insertion"
+    ]
+  }
+}

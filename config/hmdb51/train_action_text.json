@@ -1,0 +1,746 @@
+{
+    "brush_hair": {
+        "entities": [
+            "hair",
+            "brush",
+            "hand"
+        ],
+        "sub_actions": {
+            "lift_brush_to_head": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "stroke_through_hair_initiation": [
+                0.9,
+                0.95,
+                0.6
+            ],
+            "stroke_through_hair_completion": [
+                0.4,
+                0.2,
+                0.85
+            ]
+        }
+    },
+    "catch": {
+        "entities": [
+            "ball",
+            "arm",
+            "finger"
+        ],
+        "sub_actions": {
+            "reach_out_for_ball": [
+                0.7,
+                0.2,
+                0.3
+            ],
+            "arm_closes_in_on_ball": [
+                0.8,
+                0.5,
+                0.4
+            ],
+            "ball_contacted_finger": [
+                0.6,
+                0.9,
+                0.5
+            ]
+        }
+    },
+    "chew": {
+        "entities": [
+            "food",
+            "jaw",
+            "teeth"
+        ],
+        "sub_actions": {
+            "open_jaw_initiation": [
+                0.5,
+                0.1,
+                0.2
+            ],
+            "bring_food_to_teeth": [
+                0.7,
+                0.8,
+                0.6
+            ],
+            "close_jaw_chewing": [
+                0.3,
+                0.4,
+                0.9
+            ]
+        }
+    },
+    "clap": {
+        "entities": [
+            "hands",
+            "wrist",
+            "shoulder"
+        ],
+        "sub_actions": {
+            "lift_hands_together": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "wrist_touches": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "release_hands_apart": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "climb": {
+        "entities": [
+            "tree",
+            "foot",
+            "hand"
+        ],
+        "sub_actions": {
+            "approach_tree": [
+                0.7,
+                0.2,
+                0.3
+            ],
+            "grab_branch_with_hand": [
+                0.8,
+                0.5,
+                0.4
+            ],
+            "step_up_with_foot": [
+                0.3,
+                0.4,
+                0.9
+            ]
+        }
+    },
+    "climb_stairs": {
+        "entities": [
+            "stairs",
+            "foot",
+            "hand"
+        ],
+        "sub_actions": {
+            "approach_stairs": [
+                0.7,
+                0.2,
+                0.3
+            ],
+            "place_foot_on_step": [
+                0.8,
+                0.5,
+                0.4
+            ],
+            "grasp_railing_with_hand": [
+                0.3,
+                0.4,
+                0.9
+            ]
+        }
+    },
+    "dive": {
+        "entities": [
+            "water",
+            "leg",
+            "arm"
+        ],
+        "sub_actions": {
+            "prepare_to_jump_into_water": [
+                0.5,
+                0.1,
+                0.2
+            ],
+            "extend_legs_and_arms": [
+                0.7,
+                0.8,
+                0.6
+            ],
+            "enter_water": [
+                0.3,
+                0.4,
+                0.9
+            ]
+        }
+    },
+    "draw_sword": {
+        "entities": [
+            "sword",
+            "hand",
+            "arm"
+        ],
+        "sub_actions": {
+            "reach_for_sword": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "grasp_sword_with_arm": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "pull_sword_out": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "dribble": {
+        "entities": [
+            "ball",
+            "hand",
+            "arm"
+        ],
+        "sub_actions": {
+            "approach_ball": [
+                0.7,
+                0.2,
+                0.3
+            ],
+            "control_ball_with_hand": [
+                0.8,
+                0.5,
+                0.4
+            ],
+            "move_ball_forward": [
+                0.3,
+                0.4,
+                0.9
+            ]
+        }
+    },
+    "drink": {
+        "entities": [
+            "cup",
+            "lips",
+            "mouth"
+        ],
+        "sub_actions": {
+            "lift_cup_to_mouth": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "touch_lips_to_cup": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "bring_cup_to_lips": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "fall_floor": {
+        "entities": [
+            "body",
+            "leg",
+            "arm"
+        ],
+        "sub_actions": {
+            "lose_balance": [
+                0.7,
+                0.2,
+                0.3
+            ],
+            "drop_to_floor": [
+                0.8,
+                0.5,
+                0.4
+            ],
+            "land_on_body": [
+                0.3,
+                0.4,
+                0.9
+            ]
+        }
+    },
+    "flic_flac": {
+        "entities": [
+            "foot",
+            "leg",
+            "arm"
+        ],
+        "sub_actions": {
+            "lift_foot_high": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "flip_foot_over": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "land_foot_down": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "handstand": {
+        "entities": [
+            "head",
+            "arm",
+            "leg"
+        ],
+        "sub_actions": {
+            "lift_head_off_ground": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "balance_on_arms": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "hold_position": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "hug": {
+        "entities": [
+            "other_person",
+            "arm",
+            "hand"
+        ],
+        "sub_actions": {
+            "extend_arms_towards_other": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "wrap_arms_around_other": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "squeeze_other_person": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "jump": {
+        "entities": [
+            "leg",
+            "arm",
+            "body"
+        ],
+        "sub_actions": {
+            "prepare_to_jump": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "launch_from_ground": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "land_on_legs": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "kiss": {
+        "entities": [
+            "other_person",
+            "lip",
+            "face"
+        ],
+        "sub_actions": {
+            "approach_other_person": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "touch_lips_to_other_face": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "complete_kiss": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "pullup": {
+        "entities": [
+            "bar",
+            "hand",
+            "arm"
+        ],
+        "sub_actions": {
+            "hang_from_bar": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "pull_body_towards_bar": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "release_from_bar": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "punch": {
+        "entities": [
+            "fist",
+            "arm",
+            "target"
+        ],
+        "sub_actions": {
+            "cock_fist": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "swing_arm_towards_target": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "impact_target": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "push": {
+        "entities": [
+            "object",
+            "hand",
+            "arm"
+        ],
+        "sub_actions": {
+            "approach_object": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "apply_force_with_hand": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "release_object": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "ride_bike": {
+        "entities": [
+            "bike",
+            "leg",
+            "seat"
+        ],
+        "sub_actions": {
+            "mount_bike": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "pedal_with_leg": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "steer_bike_with_hand": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "ride_horse": {
+        "entities": [
+            "horse",
+            "leg",
+            "seat"
+        ],
+        "sub_actions": {
+            "mount_horse": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "control_horse_with_legs": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "guide_horse_with_hand": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "shake_hands": {
+        "entities": [
+            "hand",
+            "other_person",
+            "arm"
+        ],
+        "sub_actions": {
+            "extend_hands_towards_other": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "shake_hands": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "release_hands": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "shoot_bow": {
+        "entities": [
+            "bow",
+            "arrow",
+            "hand"
+        ],
+        "sub_actions": {
+            "draw_arrow_back": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "release_arrow": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "follow_through": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "situp": {
+        "entities": [
+            "body",
+            "leg",
+            "hand"
+        ],
+        "sub_actions": {
+            "lie_down_on_ground": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "raise_upper_body": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "lower_body_back_down": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "stand": {
+        "entities": [
+            "leg",
+            "foot",
+            "body"
+        ],
+        "sub_actions": {
+            "bend_knees": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "straighten_legs": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "align_body_vertical": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "sword": {
+        "entities": [
+            "sword",
+            "hand",
+            "arm"
+        ],
+        "sub_actions": {
+            "draw_sword": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "wield_sword": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "return_sword_to_belt": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "sword_exercise": {
+        "entities": [
+            "sword",
+            "hand",
+            "arm"
+        ],
+        "sub_actions": {
+            "grasp_sword_with_hand": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "swing_sword": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "return_sword_to_initial_position": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "throw": {
+        "entities": [
+            "ball",
+            "arm",
+            "hand"
+        ],
+        "sub_actions": {
+            "approach_ball": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "throw_ball": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "release_ball": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "turn": {
+        "entities": [
+            "body",
+            "leg",
+            "arm"
+        ],
+        "sub_actions": {
+            "initiate_turn": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "execute_turn": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "complete_turn": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "walk": {
+        "entities": [
+            "leg",
+            "foot",
+            "body"
+        ],
+        "sub_actions": {
+            "lift_foot_initiation": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "move_foot_forward": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "place_foot_down": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    },
+    "wave": {
+        "entities": [
+            "arm",
+            "hand",
+            "finger"
+        ],
+        "sub_actions": {
+            "extend_arm": [
+                0.8,
+                0.1,
+                0.5
+            ],
+            "wiggle_finger": [
+                0.9,
+                0.9,
+                0.6
+            ],
+            "retract_arm": [
+                0.4,
+                0.2,
+                0.8
+            ]
+        }
+    }
+}

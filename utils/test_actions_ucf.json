@@ -1,0 +1,254 @@
+{
+  "Blowing Candles": {
+    "entities": [
+      "candle_flames",
+      "orbicularis_oris",
+      "diaphragm"
+    ],
+    "sub_actions": [
+      "contract_diaphragm_and_purse_orbicularis_oris",
+      "direct_exhaled_air_stream_at_candle_flames",
+      "extinguish_candle_flames_with_exhalation"
+    ]
+  },
+  "Clean And Jerk": {
+    "entities": [
+      "barbell",
+      "quadriceps",
+      "triceps_brachii"
+    ],
+    "sub_actions": [
+      "pull_barbell_from_floor_to_clavicles",
+      "dip_and_drive_barbell_overhead",
+      "lockout_elbows_and_stabilize_barbell"
+    ]
+  },
+  "Cliff Diving": {
+    "entities": [
+      "cliff_edge",
+      "rectus_abdominis",
+      "water_surface"
+    ],
+    "sub_actions": [
+      "step_off_cliff_edge_and_initiate_descent",
+      "tuck_rectus_abdominis_during_freefall",
+      "extend_body_and_penetrate_water_surface"
+    ]
+  },
+  "Cutting in Kitchen": {
+    "entities": [
+      "chef_knife",
+      "cutting_board",
+      "flexor_digitorum"
+    ],
+    "sub_actions": [
+      "position_food_on_cutting_board",
+      "draw_chef_knife_through_ingredients",
+      "release_flexor_digitorum_and_clear_board"
+    ]
+  },
+  "Diving": {
+    "entities": [
+      "springboard",
+      "gastrocnemius",
+      "pool_water"
+    ],
+    "sub_actions": [
+      "bounce_on_springboard_and_initiate_takeoff",
+      "contract_gastrocnemius_and_rotate_in_air",
+      "enter_pool_water_with_streamlined_body"
+    ]
+  },
+  "Floor Gymnastics": {
+    "entities": [
+      "gymnastics_mat",
+      "gluteus_maximus",
+      "shoulder_girdle"
+    ],
+    "sub_actions": [
+      "sprint_across_gymnastics_mat",
+      "engage_gluteus_maximus_and_execute_tumble",
+      "land_on_feet_and_stabilize_shoulders"
+    ]
+  },
+  "Golf Swing": {
+    "entities": [
+      "golf_club",
+      "oblique_muscles",
+      "golf_ball"
+    ],
+    "sub_actions": [
+      "rotate_torso_and_raise_golf_club",
+      "contract_oblique_muscles_and_accelerate_clubhead",
+      "strike_golf_ball_and_follow_through"
+    ]
+  },
+  "Handstand Walking": {
+    "entities": [
+      "palmar_fascia",
+      "deltoids",
+      "floor_surface"
+    ],
+    "sub_actions": [
+      "kick_up_and_balance_on_palmar_fascia",
+      "shift_weight_and_alternate_deltoid_support",
+      "propel_body_across_floor_surface"
+    ]
+  },
+  "Horse Race": {
+    "entities": [
+      "thoroughbred",
+      "saddle",
+      "adductor_magnus"
+    ],
+    "sub_actions": [
+      "mount_thoroughbred_and_settle_into_saddle",
+      "engage_adductor_magnus_and_cue_acceleration",
+      "maintain_balance_and_gallop_along_race_track"
+    ]
+  },
+  "Ice Dancing": {
+    "entities": [
+      "ice_blades",
+      "partner_torso",
+      "quadriceps"
+    ],
+    "sub_actions": [
+      "glide_on_ice_blades_and_initiate_hold",
+      "coordinate_quadriceps_and_rotate_with_partner_torso",
+      "execute_spin_and_extend_ice_blades"
+    ]
+  },
+  "Jump Rope": {
+    "entities": [
+      "jump_rope",
+      "gastrocnemius",
+      "wrist_flexors"
+    ],
+    "sub_actions": [
+      "position_jump_rope_behind_calves",
+      "rotate_jump_rope_with_wrist_flexors",
+      "contract_gastrocnemius_and_clear_rope"
+    ]
+  },
+  "Pommel Horse": {
+    "entities": [
+      "pommel_horse",
+      "triceps_brachii",
+      "hip_flexors"
+    ],
+    "sub_actions": [
+      "mount_pommel_horse_and_grip_handles",
+      "swing_legs_using_hip_flexors",
+      "support_bodyweight_with_triceps_brachii"
+    ]
+  },
+  "Punch": {
+    "entities": [
+      "boxing_glove",
+      "rectus_abdominis",
+      "opponent_guard"
+    ],
+    "sub_actions": [
+      "rotate_torso_and_cock_rectus_abdominis",
+      "extend_arm_and_drive_boxing_glove_forward",
+      "impact_opponent_guard_and_retract_fist"
+    ]
+  },
+  "Rock Climbing Indoor": {
+    "entities": [
+      "climbing_hold",
+      "flexor_digitorum",
+      "climbing_wall"
+    ],
+    "sub_actions": [
+      "grip_climbing_hold_with_flexor_digitorum",
+      "pull_bodyweight_up_climbing_wall",
+      "reach_and_secure_next_climbing_hold"
+    ]
+  },
+  "Salsa Spin": {
+    "entities": [
+      "dance_floor",
+      "latissimus_dorsi",
+      "partner_hand"
+    ],
+    "sub_actions": [
+      "establish_frame_and_grip_partner_hand",
+      "pivot_on_dance_floor_and_rotate_latissimus_dorsi",
+      "complete_spin_and_release_partner_hand"
+    ]
+  },
+  "Skiing": {
+    "entities": [
+      "ski_edges",
+      "tibialis_anterior",
+      "snow_slope"
+    ],
+    "sub_actions": [
+      "lean_into_ski_edges_and_initiate_turn",
+      "flex_tibialis_anterior_and_carve_snow_slope",
+      "maintain_edge_pressure_and_glide_downhill"
+    ]
+  },
+  "Sky Diving": {
+    "entities": [
+      "parachute_canopy",
+      "rectus_abdominis",
+      "atmosphere"
+    ],
+    "sub_actions": [
+      "exit_aircraft_and_deploy_parachute_canopy",
+      "stabilize_body_with_rectus_abdominis",
+      "descend_through_atmosphere_and_prepare_landing"
+    ]
+  },
+  "Still Rings": {
+    "entities": [
+      "gymnastic_rings",
+      "pectoralis_major",
+      "shoulder_girdle"
+    ],
+    "sub_actions": [
+      "grip_gymnastic_rings_and_initiate_support",
+      "engage_pectoralis_major_and_hold_static_position",
+      "stabilize_shoulder_girdle_and_control_descent"
+    ]
+  },
+  "Surfing": {
+    "entities": [
+      "surfboard",
+      "gastrocnemius",
+      "ocean_wave"
+    ],
+    "sub_actions": [
+      "paddle_and_pop_up_on_surfboard",
+      "balance_with_gastrocnemius_and_ridge_ocean_wave",
+      "carve_turn_and_exit_ocean_wave"
+    ]
+  },
+  "Tennis Swing": {
+    "entities": [
+      "tennis_racket",
+      "forearm_pronators",
+      "tennis_ball"
+    ],
+    "sub_actions": [
+      "rotate_torso_and_load_forearm_pronators",
+      "accelerate_tennis_racket_and_strike_tennis_ball",
+      "follow_through_and_reset_forearm_pronators"
+    ]
+  },
+  "Volleyball Spiking": {
+    "entities": [
+      "volleyball",
+      "deltoids",
+      "net_tape"
+    ],
+    "sub_actions": [
+      "approach_net_and_elevate_body",
+      "draw_back_arm_and_contract_deltoids",
+      "strike_volleyball_over_net_tape"
+    ]
+  }
+}

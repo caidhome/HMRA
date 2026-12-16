@@ -1,0 +1,290 @@
+{
+  "Approaching [something] with your camera": {
+    "entities": [
+      "camera_lens",
+      "target_object",
+      "ankle_dorsiflexors"
+    ],
+    "sub_actions": [
+      "orient_camera_lens_toward_target",
+      "advance_ankle_dorsiflexors_toward_target",
+      "stabilize_camera_lens_at_proximity"
+    ]
+  },
+  "Digging [something] out of [something]": {
+    "entities": [
+      "excavation_tool",
+      "embedded_object",
+      "forearm_pronators"
+    ],
+    "sub_actions": [
+      "insert_excavation_tool_into_medium",
+      "lever_forearm_pronators_to_dislodge_embedded_object",
+      "extract_embedded_object_with_excavation_tool"
+    ]
+  },
+  "Dropping [something] next to [something]": {
+    "entities": [
+      "dropped_item",
+      "reference_object",
+      "finger_flexors"
+    ],
+    "sub_actions": [
+      "position_dropped_item_adjacent_to_reference_object",
+      "release_finger_flexors_to_free_dropped_item",
+      "allow_dropped_item_to_settle_next_to_reference_object"
+    ]
+  },
+  "Dropping [something] onto [something]": {
+    "entities": [
+      "dropped_item",
+      "impact_surface",
+      "finger_flexors"
+    ],
+    "sub_actions": [
+      "align_dropped_item_above_impact_surface",
+      "release_finger_flexors_to_free_dropped_item",
+      "allow_dropped_item_to_contact_impact_surface"
+    ]
+  },
+  "Failing to put [something] into [something] because [something] does not fit": {
+    "entities": [
+      "oversized_object",
+      "container_aperture",
+      "wrist_extensors"
+    ],
+    "sub_actions": [
+      "align_oversized_object_with_container_aperture",
+      "press_wrist_extensors_to_force_oversized_object",
+      "halt_insertion_as_oversized_object_blocks_container_aperture"
+    ]
+  },
+  "Lifting up one end of [something] without letting it drop down": {
+    "entities": [
+      "elongated_object",
+      "pivot_end",
+      "biceps_brachii"
+    ],
+    "sub_actions": [
+      "grip_elongated_object_at_target_end",
+      "contract_biceps_brachii_to_raise_elongated_object",
+      "maintain_elevation_of_elongated_object_above_pivot_end"
+    ]
+  },
+  "Picking [something] up": {
+    "entities": [
+      "target_item",
+      "grasping_surface",
+      "thenar_muscles"
+    ],
+    "sub_actions": [
+      "lower_hand_toward_grasping_surface",
+      "engage_thenar_muscles_to_clamp_target_item",
+      "elevate_target_item_from_grasping_surface"
+    ]
+  },
+  "Poking a stack of [something] without the stack collapsing": {
+    "entities": [
+      "pointed_implement",
+      "stacked_items",
+      "index_finger_extensors"
+    ],
+    "sub_actions": [
+      "align_pointed_implement_with_stacked_items",
+      "extend_index_finger_extensors_to_contact_stacked_items",
+      "withdraw_pointed_implement_while_stacked_items_remain_stable"
+    ]
+  },
+  "Pouring [something] out of [something]": {
+    "entities": [
+      "liquid_container",
+      "fluid_stream",
+      "wrist_supinators"
+    ],
+    "sub_actions": [
+      "tilt_liquid_container_via_wrist_supinators",
+      "direct_fluid_stream_from_liquid_container",
+      "return_liquid_container_to_upright_position"
+    ]
+  },
+  "Pretending to open [something] without actually opening it": {
+    "entities": [
+      "sealed_object",
+      "hinge_mechanism",
+      "thumb_abductors"
+    ],
+    "sub_actions": [
+      "position_thumb_abductors_on_sealed_object",
+      "simulate_rotation_toward_hinge_mechanism",
+      "halt_movement_before_sealed_object_separates"
+    ]
+  },
+  "Pretending to put [something] behind [something]": {
+    "entities": [
+      "concealed_item",
+      "occluding_barrier",
+      "shoulder_flexors"
+    ],
+    "sub_actions": [
+      "advance_concealed_item_toward_occluding_barrier",
+      "simulate_placement_via_shoulder_flexors",
+      "retain_concealed_item_in_front_of_occluding_barrier"
+    ]
+  },
+  "Pretending to put [something] into [something]": {
+    "entities": [
+      "simulated_payload",
+      "receptacle_opening",
+      "elbow_flexors"
+    ],
+    "sub_actions": [
+      "align_simulated_payload_above_receptacle_opening",
+      "descend_elbow_flexors_toward_receptacle_opening",
+      "arrest_motion_before_simulated_payload_enters"
+    ]
+  },
+  "Pretending to put [something] underneath [something]": {
+    "entities": [
+      "target_object",
+      "overhanging_surface",
+      "wrist_flexors"
+    ],
+    "sub_actions": [
+      "slide_target_object_toward_overhanging_surface",
+      "lower_wrist_flexors_beneath_overhanging_surface",
+      "withdraw_target_object_before_contact_with_overhanging_surface"
+    ]
+  },
+  "Pretending to sprinkle air onto [something]": {
+    "entities": [
+      "hand_cup",
+      "target_surface",
+      "finger_abductors"
+    ],
+    "sub_actions": [
+      "cup_hand_cup_above_target_surface",
+      "oscillate_finger_abductors_to_mimic_dispensing",
+      "maintain_hand_cup_over_target_surface"
+    ]
+  },
+  "Pulling [something] from left to right": {
+    "entities": [
+      "dragged_object",
+      "traction_surface",
+      "latissimus_dorsi"
+    ],
+    "sub_actions": [
+      "grasp_dragged_object_at_left_position",
+      "engage_latissimus_dorsi_to_translate_dragged_object",
+      "complete_rightward_translation_of_dragged_object"
+    ]
+  },
+  "Pulling [something] out of [something]": {
+    "entities": [
+      "extracted_item",
+      "enclosing_cavity",
+      "biceps_brachii"
+    ],
+    "sub_actions": [
+      "secure_grip_on_extracted_item_within_enclosing_cavity",
+      "contract_biceps_brachii_to_translate_extracted_item",
+      "fully_disengage_extracted_item_from_enclosing_cavity"
+    ]
+  },
+  "Pushing [something] from right to left": {
+    "entities": [
+      "propelled_object",
+      "contact_plane",
+      "triceps_brachii"
+    ],
+    "sub_actions": [
+      "place_hands_on_propelled_object_at_right_position",
+      "extend_triceps_brachii_to_drive_propelled_object",
+      "complete_leftward_displacement_of_propelled_object"
+    ]
+  },
+  "Removing [something], revealing [something] behind": {
+    "entities": [
+      "occluding_cover",
+      "hidden_item",
+      "shoulder_abductors"
+    ],
+    "sub_actions": [
+      "grasp_occluding_cover_at_edge",
+      "activate_shoulder_abductors_to_translate_occluding_cover",
+      "expose_hidden_item_as_occluding_cover_clears"
+    ]
+  },
+  "Showing [something] next to [something]": {
+    "entities": [
+      "displayed_item",
+      "comparison_object",
+      "wrist_extensors"
+    ],
+    "sub_actions": [
+      "position_displayed_item_adjacent_to_comparison_object",
+      "stabilize_wrist_extensors_to_align_displayed_item",
+      "hold_displayed_item_parallel_to_comparison_object"
+    ]
+  },
+  "Showing that [something] is empty": {
+    "entities": [
+      "container_body",
+      "interior_cavity",
+      "wrist_supinators"
+    ],
+    "sub_actions": [
+      "rotate_container_body_via_wrist_supinators",
+      "orient_interior_cavity_toward_viewer",
+      "maintain_container_body_inversion_to_display_interior_cavity"
+    ]
+  },
+  "Spilling [something] behind [something]": {
+    "entities": [
+      "spilled_substance",
+      "obstruction_barrier",
+      "wrist_flexors"
+    ],
+    "sub_actions": [
+      "tilt_container_via_wrist_flexors_past_obstruction_barrier",
+      "release_spilled_substance_behind_obstruction_barrier",
+      "allow_spilled_substance_to_pool_behind_obstruction_barrier"
+    ]
+  },
+  "Taking [something] out of [something]": {
+    "entities": [
+      "retrieved_item",
+      "storage_compartment",
+      "finger_flexors"
+    ],
+    "sub_actions": [
+      "insert_finger_flexors_into_storage_compartment",
+      "grasp_retrieved_item_within_storage_compartment",
+      "withdraw_retrieved_item_from_storage_compartment"
+    ]
+  },
+  "Throwing [something] in the air and letting it fall": {
+    "entities": [
+      "projectile_object",
+      "release_point",
+      "deltoid_muscles"
+    ],
+    "sub_actions": [
+      "cock_deltoid_muscles_to_elevate_projectile_object",
+      "accelerate_projectile_object_upward_from_release_point",
+      "allow_projectile_object_to_descend_under_gravity"
+    ]
+  },
+  "Tipping [something] over": {
+    "entities": [
+      "unstable_object",
+      "base_edge",
+      "forearm_pronators"
+    ],
+    "sub_actions": [
+      "apply_lateral_force_via_forearm_pronators_to_unstable_object",
+      "shift_center_of_mass_past_base_edge",
+      "allow_unstable_object_to_rotate_and_contact_surface"
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "blasting sand": {
+    "entities": [
+      "sandblasting_nozzle",
+      "abrasive_grit",
+      "trigger_finger"
+    ],
+    "sub_actions": [
+      "grip_nozzle_and_aim_at_surface",
+      "squeeze_trigger_to_release_grit",
+      "sweep_nozzle_across_target_area"
+    ]
+  },
+  "busking": {
+    "entities": [
+      "acoustic_guitar",
+      "coin_container",
+      "vocal_cords"
+    ],
+    "sub_actions": [
+      "position_guitar_and_open_case",
+      "strum_strings_and_project_vocals",
+      "pause_to_receive_donations"
+    ]
+  },
+  "cutting watermelon": {
+    "entities": [
+      "chef_knife",
+      "watermelon_rind",
+      "cutting_board"
+    ],
+    "sub_actions": [
+      "align_knife_on_watermelon_surface",
+      "apply_downward_force_through_rind",
+      "separate_halves_on_cutting_board"
+    ]
+  },
+  "dancing ballet": {
+    "entities": [
+      "pointe_shoes",
+      "ballet_barre",
+      "ankle_extensors"
+    ],
+    "sub_actions": [
+      "grip_barre_and_align_posture",
+      "rise_onto_pointe_shoes",
+      "execute_turn_with_ankle_control"
+    ]
+  },
+  "dancing charleston": {
+    "entities": [
+      "knee_joints",
+      "t_bar_shoes",
+      "hip_flexors"
+    ],
+    "sub_actions": [
+      "shift_weight_to_back_foot",
+      "kick_forward_with_knee_and_hip",
+      "twist_ankles_and_return_to_stance"
+    ]
+  },
+  "dancing macarena": {
+    "entities": [
+      "forearm_extensors",
+      "shoulder_abductors",
+      "hip_rotators"
+    ],
+    "sub_actions": [
+      "extend_arms_forward_and_cross_palms",
+      "rotate_shoulders_and_place_hands_on_head",
+      "shake_hips_and_step_to_side"
+    ]
+  },
+  "diving cliff": {
+    "entities": [
+      "cliff_edge",
+      "aerodynamic_torso",
+      "water_surface"
+    ],
+    "sub_actions": [
+      "stand_at_cliff_edge_and_align_body",
+      "leap_forward_and_tuck_torso",
+      "pierce_water_surface_with_arms"
+    ]
+  },
+  "filling eyebrows": {
+    "entities": [
+      "eyebrow_pencil",
+      "brow_arch",
+      "dominant_hand"
+    ],
+    "sub_actions": [
+      "position_pencil_at_brow_start",
+      "draw_hairlike_strokes_along_arch",
+      "blend_and_shape_with_hand"
+    ]
+  },
+  "folding paper": {
+    "entities": [
+      "paper_sheet",
+      "fingertips",
+      "crease_line"
+    ],
+    "sub_actions": [
+      "align_edges_of_paper_sheet",
+      "press_fingertips_along_crease_line",
+      "flatten_folded_section"
+    ]
+  },
+  "hula hooping": {
+    "entities": [
+      "plastic_hoop",
+      "hip_girdle",
+      "lumbar_spine"
+    ],
+    "sub_actions": [
+      "spin_hoop_around_waist",
+      "oscillate_hip_girdle_to_maintain_momentum",
+      "stabilize_lumbar_spine_during_rotation"
+    ]
+  },
+  "hurling (sport)": {
+    "entities": [
+      "hurley_stick",
+      "sliotar_ball",
+      "striking_hand"
+    ],
+    "sub_actions": [
+      "balance_sliotar_on_hurley_stick",
+      "swing_striking_hand_to_strike_ball",
+      "follow_through_with_hurley_stick"
+    ]
+  },
+  "ice skating": {
+    "entities": [
+      "ice_blades",
+      "quadriceps_muscles",
+      "frozen_surface"
+    ],
+    "sub_actions": [
+      "push_off_with_ice_blades",
+      "glide_on_frozen_surface_with_quadriceps",
+      "cross_blades_to_execute_turn"
+    ]
+  },
+  "paragliding": {
+    "entities": [
+      "paraglider_canopy",
+      "control_lines",
+      "harness_system"
+    ],
+    "sub_actions": [
+      "inflate_canopy_and_check_control_lines",
+      "lean_into_harness_system_for_takeoff",
+      "steer_canopy_via_control_lines"
+    ]
+  },
+  "playing drums": {
+    "entities": [
+      "drumsticks",
+      "snare_drum",
+      "wrist_flexors"
+    ],
+    "sub_actions": [
+      "grip_drumsticks_and_raise_arms",
+      "strike_snare_drum_with_wrist_flexors",
+      "rebound_sticks_and_reset_position"
+    ]
+  },
+  "playing monopoly": {
+    "entities": [
+      "game_board",
+      "property_cards",
+      "dice_cup"
+    ],
+    "sub_actions": [
+      "shake_dice_cup_and_roll_on_board",
+      "move_token_and_draw_property_cards",
+      "exchange_currency_and_build_houses"
+    ]
+  },
+  "playing trumpet": {
+    "entities": [
+      "trumpet_mouthpiece",
+      "valve_pistons",
+      "embouchure_lips"
+    ],
+    "sub_actions": [
+      "position_mouthpiece_and_set_embouchure",
+      "press_valve_pistons_and_blow_air",
+      "release_valves_and_lower_trumpet"
+    ]
+  },
+  "pushing car": {
+    "entities": [
+      "car_bumper",
+      "palm_hands",
+      "quadriceps_muscles"
+    ],
+    "sub_actions": [
+      "place_palm_hands_on_car_bumper",
+      "drive_quadriceps_muscles_to_generate_force",
+      "maintain_steady_push_to_move_vehicle"
+    ]
+  },
+  "riding elephant": {
+    "entities": [
+      "elephant_back",
+      "mahout_hook",
+      "rider_thighs"
+    ],
+    "sub_actions": [
+      "climb_onto_elephant_back",
+      "secure_position_with_rider_thighs",
+      "guide_movement_with_mahout_hook"
+    ]
+  },
+  "shearing sheep": {
+    "entities": [
+      "electric_shears",
+      "sheep_wool",
+      "operator_knees"
+    ],
+    "sub_actions": [
+      "position_sheep_and_grip_electric_shears",
+      "glide_shears_along_sheep_wool",
+      "remove_fleece_and_adjust_operator_knees"
+    ]
+  },
+  "side kick": {
+    "entities": [
+      "striking_foot",
+      "hip_abductors",
+      "target_torso"
+    ],
+    "sub_actions": [
+      "chamber_striking_foot_and_rotate_hip",
+      "extend_hip_abductors_to_thrust_foot",
+      "impact_target_torso_and_retract_leg"
+    ]
+  },
+  "stretching arm": {
+    "entities": [
+      "triceps_muscle",
+      "elbow_joint",
+      "opposite_hand"
+    ],
+    "sub_actions": [
+      "raise_arm_and_bend_elbow_joint",
+      "grasp_elbow_with_opposite_hand",
+      "pull_to_lengthen_triceps_muscle"
+    ]
+  },
+  "tap dancing": {
+    "entities": [
+      "tap_shoes",
+      "metatarsal_phalanges",
+      "hardwood_floor"
+    ],
+    "sub_actions": [
+      "balance_on_metatarsal_phalanges",
+      "strike_hardwood_floor_with_tap_shoes",
+      "recover_and_reset_tap_shoes"
+    ]
+  },
+  "throwing axe": {
+    "entities": [
+      "axe_handle",
+      "wooden_target",
+      "rotator_cuff"
+    ],
+    "sub_actions": [
+      "grip_axe_handle_and_cock_rotator_cuff",
+      "swing_arm_and_release_axe_handle",
+      "embed_axe_into_wooden_target"
+    ]
+  },
+  "unboxing": {
+    "entities": [
+      "cardboard_box",
+      "utility_blade",
+      "packing_tape"
+    ],
+    "sub_actions": [
+      "slice_packing_tape_with_utility_blade",
+      "open_cardboard_box_flaps",
+      "extract_contents_from_box"
+    ]
+  }
+}

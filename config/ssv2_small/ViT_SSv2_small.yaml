@@ -1,0 +1,1155 @@
+_BASE: ../OTAM_base.yaml
+TASK_TYPE: few_shot_action
+RANDOM_SEED: 18
+SUPPORT_SHOT: 1
+TRAIN:
+  ENABLE: true
+  USE_CLASSIFICATION: true
+  USE_CLASSIFICATION_VALUE: 0.5
+  USE_ENTITIES_CLASSIFICATION: true
+  USE_ENTITIES_CLASSIFICATION_VALUE: 0.2
+  USE_MOTION_CLASSIFICATION: true
+  USE_MOTION_CLASSIFICATION_VALUE: 0.2
+  USE_ACTION_CLASSIFICATION: true
+  USE_ACTION_CLASSIFICATION_VALUE: 0.05
+  NUM_CLASS: 64
+  DATASET: SSv2-Small
+  META_BATCH: true
+  WAY: 5
+  SHOT: 1
+  QUERY_PER_CLASS: 1
+  QUERY_PER_CLASS_TEST: 1
+  NUM_TRAIN_TASKS: 40000
+  NUM_TEST_TASKS: 10000
+  VAL_FRE_ITER: 20000
+  BATCH_SIZE: 1
+  CLASS_NAME: ['Pouring [something] into [something]', 'Poking a stack of [something] without the stack collapsing', 'Pretending to poke [something]', 'Lifting up one end of [something] without letting it drop down', 'Moving [part] of [something]', 'Moving [something] and [something] away from each other', 'Removing [something], revealing [something] behind', 'Plugging [something] into [something]', 'Tipping [something] with [something in it] over, so [something in it] falls out', 'Stacking [number of] [something]', "Putting [something] onto a slanted surface but it doesn't glide down", 'Moving [something] across a surface until it falls down', 'Throwing [something] in the air and catching it', 'Putting [something that cannot actually stand upright] upright on the table, so it falls on its side', 'Holding [something] next to [something]', 'Pretending to put [something] underneath [something]', "Poking [something] so lightly that it doesn't or almost doesn't move", 'Approaching [something] with your camera', 'Poking [something] so that it spins around', 'Pushing [something] so that it falls off the table', 'Spilling [something] next to [something]', 'Pretending or trying and failing to twist [something]', 'Pulling two ends of [something] so that it separates into two pieces', 'Lifting up one end of [something], then letting it drop down', "Tilting [something] with [something] on it slightly so it doesn't fall down", 'Spreading [something] onto [something]', 'Touching (without moving) [part] of [something]', 'Turning the camera left while filming [something]', 'Pushing [something] so that it slightly moves', 'Uncovering [something]', 'Moving [something] across a surface without it falling down', 'Putting [something] behind [something]', 'Attaching [something] to [something]', 'Pulling [something] onto [something]', 'Burying [something] in [something]', 'Putting [number of] [something] onto [something]', 'Letting [something] roll along a flat surface', 'Bending [something] until it breaks', 'Showing [something] behind [something]', 'Pretending to open [something] without actually opening it', 'Pretending to put [something] onto [something]', 'Moving away from [something] with your camera', 'Wiping [something] off of [something]', 'Pretending to spread air onto [something]', 'Holding [something] over [something]', 'Pretending or failing to wipe [something] off of [something]', 'Pretending to put [something] on a surface', 'Moving [something] and [something] so they collide with each other', 'Pretending to turn [something] upside down', 'Showing [something] to the camera', 'Dropping [something] onto [something]', "Pushing [something] so that it almost falls off but doesn't", 'Piling [something] up', 'Taking [one of many similar things on the table]', 'Putting [something] in front of [something]', 'Laying [something] on the table on its side, not upright', 'Lifting a surface with [something] on it until it starts sliding down', 'Poking [something] so it slightly moves', 'Putting [something] into [something]', 'Pulling [something] from right to left', 'Showing that [something] is empty', 'Spilling [something] behind [something]', 'Letting [something] roll down a slanted surface', 'Holding [something] behind [something]']
+  ACTION_TEXT: '{
+      "Pouring [something] into [something]": {
+        "entities": [
+          "source_container",
+          "liquid_stream",
+          "target_vessel"
+        ],
+        "sub_actions": [
+          "tilt_source_container_over_target",
+          "direct_liquid_stream_into_vessel",
+          "return_container_to_upright_position"
+        ]
+      },
+      "Poking a stack of [something] without the stack collapsing": {
+        "entities": [
+          "index_finger",
+          "stacked_blocks",
+          "center_of_mass"
+        ],
+        "sub_actions": [
+          "extend_index_finger_toward_stack",
+          "apply_lateral_force_to_stack_edge",
+          "withdraw_finger_while_maintaining_balance"
+        ]
+      },
+      "Pretending to poke [something]": {
+        "entities": [
+          "index_finger",
+          "target_surface",
+          "wrist_extensors"
+        ],
+        "sub_actions": [
+          "raise_index_finger_toward_target",
+          "halt_finger_approach_before_contact",
+          "retract_finger_without_touching"
+        ]
+      },
+      "Lifting up one end of [something] without letting it drop down": {
+        "entities": [
+          "thumb_and_index_pad",
+          "object_edge",
+          "forearm_supinators"
+        ],
+        "sub_actions": [
+          "grip_object_edge_with_fingers",
+          "elevate_edge_to_target_height",
+          "maintain_elevated_position_steadily"
+        ]
+      },
+      "Moving [part] of [something]": {
+        "entities": [
+          "manipulated_component",
+          "pivot_joint",
+          "hand_grasp"
+        ],
+        "sub_actions": [
+          "secure_grip_on_component",
+          "rotate_component_around_pivot",
+          "release_component_at_new_angle"
+        ]
+      },
+      "Moving [something] and [something] away from each other": {
+        "entities": [
+          "left_hand_grasp",
+          "right_hand_grasp",
+          "separation_axis"
+        ],
+        "sub_actions": [
+          "establish_dual_hand_grips",
+          "translate_objects_along_separation_axis",
+          "maintain_distance_between_objects"
+        ]
+      },
+      "Removing [something], revealing [something] behind": {
+        "entities": [
+          "occluding_object",
+          "hidden_target",
+          "grasping_hand"
+        ],
+        "sub_actions": [
+          "grasp_occluding_object_firmly",
+          "translate_object_out_of_line_of_sight",
+          "expose_hidden_target_to_view"
+        ]
+      },
+      "Plugging [something] into [something]": {
+        "entities": [
+          "connector_pins",
+          "receptacle_port",
+          "wrist_pronators"
+        ],
+        "sub_actions": [
+          "align_connector_with_receptacle",
+          "insert_pins_into_port_opening",
+          "seat_connector_fully_into_socket"
+        ]
+      },
+      "Tipping [something] with [something in it] over, so [something in it] falls out": {
+        "entities": [
+          "container_body",
+          "internal_contents",
+          "tipping_edge"
+        ],
+        "sub_actions": [
+          "grip_container_near_tipping_edge",
+          "rotate_container_past_critical_angle",
+          "allow_contents_to_slide_out"
+        ]
+      },
+      "Stacking [number of] [something]": {
+        "entities": [
+          "base_object",
+          "upper_object",
+          "vertical_alignment_axis"
+        ],
+        "sub_actions": [
+          "position_base_object_on_surface",
+          "lower_upper_object_toward_base",
+          "align_and_release_upper_object"
+        ]
+      },
+      "Putting [something] onto a slanted surface but it doesnt glide down": {
+        "entities": [
+          "object_base",
+          "inclined_plane",
+          "friction_surface"
+        ],
+        "sub_actions": [
+          "approach_inclined_plane_with_object",
+          "place_object_base_on_slope",
+          "verify_static_equilibrium_on_surface"
+        ]
+      },
+      "Moving [something] across a surface until it falls down": {
+        "entities": [
+          "sliding_object",
+          "table_edge",
+          "pushing_fingers"
+        ],
+        "sub_actions": [
+          "propel_object_across_flat_surface",
+          "guide_object_past_table_boundary",
+          "release_object_as_it_descends"
+        ]
+      },
+      "Throwing [something] in the air and catching it": {
+        "entities": [
+          "projectile_object",
+          "launching_hand",
+          "catching_hand"
+        ],
+        "sub_actions": [
+          "accelerate_object_upward_with_launching_hand",
+          "track_object_at_apex_of_trajectory",
+          "close_catching_hand_around_object"
+        ]
+      },
+      "Putting [something that cannot actually stand upright] upright on the table, so it falls on its side": {
+        "entities": [
+          "unstable_object",
+          "table_surface",
+          "balancing_fingers"
+        ],
+        "sub_actions": [
+          "orient_unstable_object_vertically",
+          "release_balancing_fingers_gradually",
+          "observe_object_topple_onto_side"
+        ]
+      },
+      "Holding [something] next to [something]": {
+        "entities": [
+          "held_object",
+          "reference_object",
+          "static_grip"
+        ],
+        "sub_actions": [
+          "grasp_held_object_securely",
+          "position_object_adjacent_to_reference",
+          "maintain_proximity_without_contact"
+        ]
+      },
+      "Pretending to put [something] underneath [something]": {
+        "entities": [
+          "manipulated_item",
+          "overhanging_target",
+          "approaching_hand"
+        ],
+        "sub_actions": [
+          "carry_item_toward_overhang",
+          "pause_hand_beneath_target_edge",
+          "withdraw_item_without_insertion"
+        ]
+      },
+      "Poking [something] so lightly that it doesnt or almost doesnt move": {
+        "entities": [
+          "fingertip_pad",
+          "target_surface",
+          "minimal_force_vector"
+        ],
+        "sub_actions": [
+          "extend_fingertip_toward_target",
+          "apply_negligible_contact_pressure",
+          "retract_fingertip_immediately"
+        ]
+      },
+      "Approaching [something] with your camera": {
+        "entities": [
+          "camera_lens",
+          "target_subject",
+          "forward_translation"
+        ],
+        "sub_actions": [
+          "orient_camera_toward_subject",
+          "advance_camera_along_viewing_axis",
+          "stabilize_lens_near_subject"
+        ]
+      },
+      "Poking [something] so that it spins around": {
+        "entities": [
+          "index_finger",
+          "rotational_object",
+          "tangential_force"
+        ],
+        "sub_actions": [
+          "align_finger_with_object_edge",
+          "apply_off_center_impulse",
+          "observe_object_rotate_freely"
+        ]
+      },
+      "Pushing [something] so that it falls off the table": {
+        "entities": [
+          "pushing_palm",
+          "tabletop_object",
+          "edge_boundary"
+        ],
+        "sub_actions": [
+          "apply_horizontal_force_to_object",
+          "slide_object_across_tabletop",
+          "continue_push_past_edge"
+        ]
+      },
+      "Spilling [something] next to [something]": {
+        "entities": [
+          "liquid_container",
+          "spilled_fluid",
+          "adjacent_target"
+        ],
+        "sub_actions": [
+          "tilt_container_over_target_area",
+          "pour_fluid_onto_surface",
+          "stop_flow_adjacent_to_target"
+        ]
+      },
+      "Pretending or trying and failing to twist [something]": {
+        "entities": [
+          "gripping_hands",
+          "resistant_object",
+          "torque_application"
+        ],
+        "sub_actions": [
+          "establish_firm_dual_hand_grip",
+          "apply_rotational_force_to_object",
+          "halt_twist_due_to_resistance"
+        ]
+      },
+      "Pulling two ends of [something] so that it separates into two pieces": {
+        "entities": [
+          "left_hand_grip",
+          "right_hand_grip",
+          "fracture_point"
+        ],
+        "sub_actions": [
+          "secure_grips_at_opposite_ends",
+          "apply_tensile_force_outward",
+          "separate_material_at_fracture"
+        ]
+      },
+      "Lifting up one end of [something], then letting it drop down": {
+        "entities": [
+          "lifting_fingers",
+          "object_end",
+          "gravity_axis"
+        ],
+        "sub_actions": [
+          "elevate_object_end_with_fingers",
+          "hold_elevated_position_briefly",
+          "release_fingers_to_allow_drop"
+        ]
+      },
+      "Tilting [something] with [something] on it slightly so it doesnt fall down": {
+        "entities": [
+          "tilting_platform",
+          "resting_object",
+          "balance_point"
+        ],
+        "sub_actions": [
+          "grip_platform_edge_firmly",
+          "raise_platform_to_moderate_angle",
+          "maintain_angle_below_tipping_threshold"
+        ]
+      },
+      "Spreading [something] onto [something]": {
+        "entities": [
+          "spreading_tool",
+          "viscous_substance",
+          "target_surface"
+        ],
+        "sub_actions": [
+          "load_tool_with_substance",
+          "drag_tool_across_target_surface",
+          "flatten_substance_evenly"
+        ]
+      },
+      "Touching (without moving) [part] of [something]": {
+        "entities": [
+          "contact_finger",
+          "stationary_component",
+          "tactile_sensor"
+        ],
+        "sub_actions": [
+          "extend_finger_toward_component",
+          "make_light_surface_contact",
+          "maintain_static_touch_position"
+        ]
+      },
+      "Turning the camera left while filming [something]": {
+        "entities": [
+          "camera_body",
+          "panning_axis",
+          "tracked_subject"
+        ],
+        "sub_actions": [
+          "initiate_leftward_rotation",
+          "sweep_lens_across_scene",
+          "stabilize_camera_at_new_angle"
+        ]
+      },
+      "Pushing [something] so that it slightly moves": {
+        "entities": [
+          "pushing_finger",
+          "target_object",
+          "low_friction_surface"
+        ],
+        "sub_actions": [
+          "apply_brief_contact_force",
+          "displace_object_minimally",
+          "cease_force_after_movement"
+        ]
+      },
+      "Uncovering [something]": {
+        "entities": [
+          "covering_layer",
+          "hidden_object",
+          "lifting_hand"
+        ],
+        "sub_actions": [
+          "grasp_covering_layer_edge",
+          "peel_layer_away_from_object",
+          "fully_expose_hidden_object"
+        ]
+      },
+      "Moving [something] across a surface without it falling down": {
+        "entities": [
+          "sliding_object",
+          "boundary_edge",
+          "guiding_hand"
+        ],
+        "sub_actions": [
+          "propel_object_toward_boundary",
+          "halt_movement_near_edge",
+          "maintain_object_on_surface"
+        ]
+      },
+      "Putting [something] behind [something]": {
+        "entities": [
+          "manipulated_item",
+          "foreground_obstacle",
+          "placement_hand"
+        ],
+        "sub_actions": [
+          "navigate_item_around_obstacle",
+          "position_item_in_rear_space",
+          "release_item_behind_obstacle"
+        ]
+      },
+      "Attaching [something] to [something]": {
+        "entities": [
+          "fastening_component",
+          "receiving_base",
+          "alignment_guide"
+        ],
+        "sub_actions": [
+          "align_fastening_with_base",
+          "press_components_together",
+          "secure_attachment_firmly"
+        ]
+      },
+      "Pulling [something] onto [something]": {
+        "entities": [
+          "pulling_hand",
+          "dragged_object",
+          "target_platform"
+        ],
+        "sub_actions": [
+          "grip_object_edge_firmly",
+          "draw_object_across_gap",
+          "settle_object_onto_platform"
+        ]
+      },
+      "Burying [something] in [something]": {
+        "entities": [
+          "buried_item",
+          "granular_medium",
+          "covering_hand"
+        ],
+        "sub_actions": [
+          "place_item_into_medium_depression",
+          "scoop_medium_over_item",
+          "smooth_surface_to_hide_item"
+        ]
+      },
+      "Putting [number of] [something] onto [something]": {
+        "entities": [
+          "stacked_items",
+          "base_surface",
+          "sequential_placement"
+        ],
+        "sub_actions": [
+          "pick_first_item_from_source",
+          "place_item_onto_base_surface",
+          "repeat_placement_until_complete"
+        ]
+      },
+      "Letting [something] roll along a flat surface": {
+        "entities": [
+          "spherical_object",
+          "flat_plane",
+          "initial_push"
+        ],
+        "sub_actions": [
+          "position_sphere_on_plane",
+          "apply_initial_rotational_force",
+          "observe_uninterrupted_rolling"
+        ]
+      },
+      "Bending [something] until it breaks": {
+        "entities": [
+          "flexible_material",
+          "bending_hands",
+          "stress_point"
+        ],
+        "sub_actions": [
+          "grip_material_at_both_ends",
+          "increase_curvature_gradually",
+          "snap_material_at_stress_limit"
+        ]
+      },
+      "Showing [something] behind [something]": {
+        "entities": [
+          "revealed_item",
+          "foreground_barrier",
+          "displaying_hand"
+        ],
+        "sub_actions": [
+          "position_item_behind_barrier",
+          "shift_barrier_to_expose_item",
+          "hold_item_in_clear_view"
+        ]
+      },
+      "Pretending to open [something] without actually opening it": {
+        "entities": [
+          "gripping_hand",
+          "sealed_container",
+          "simulated_lid"
+        ],
+        "sub_actions": [
+          "grasp_container_and_lid_firmly",
+          "mimic_twisting_or_lifting_motion",
+          "return_to_closed_position"
+        ]
+      },
+      "Pretending to put [something] onto [something]": {
+        "entities": [
+          "held_object",
+          "target_surface",
+          "hovering_hand"
+        ],
+        "sub_actions": [
+          "carry_object_toward_surface",
+          "pause_hand_above_target",
+          "withdraw_object_without_release"
+        ]
+      },
+      "Moving away from [something] with your camera": {
+        "entities": [
+          "camera_body",
+          "receding_subject",
+          "backward_translation"
+        ],
+        "sub_actions": [
+          "orient_camera_toward_subject",
+          "retreat_camera_along_viewing_axis",
+          "increase_distance_from_subject"
+        ]
+      },
+      "Wiping [something] off of [something]": {
+        "entities": [
+          "cleaning_cloth",
+          "surface_debris",
+          "wiping_hand"
+        ],
+        "sub_actions": [
+          "press_cloth_against_debris",
+          "drag_cloth_across_surface",
+          "clear_debris_from_area"
+        ]
+      },
+      "Pretending to spread air onto [something]": {
+        "entities": [
+          "cupped_hands",
+          "target_surface",
+          "simulated_flow"
+        ],
+        "sub_actions": [
+          "position_hands_above_surface",
+          "mimic_pushing_motion_downward",
+          "withdraw_hands_without_contact"
+        ]
+      },
+      "Holding [something] over [something]": {
+        "entities": [
+          "suspended_object",
+          "lower_target",
+          "elevated_grip"
+        ],
+        "sub_actions": [
+          "lift_object_above_target",
+          "maintain_vertical_alignment",
+          "hold_position_steadily"
+        ]
+      },
+      "Pretending or failing to wipe [something] off of [something]": {
+        "entities": [
+          "cleaning_tool",
+          "stubborn_stain",
+          "attempting_hand"
+        ],
+        "sub_actions": [
+          "apply_tool_to_stain_area",
+          "execute_wiping_motion_repeatedly",
+          "cease_motion_with_stain_intact"
+        ]
+      },
+      "Pretending to put [something] on a surface": {
+        "entities": [
+          "manipulated_item",
+          "flat_surface",
+          "approaching_hand"
+        ],
+        "sub_actions": [
+          "lower_item_toward_surface",
+          "halt_descent_above_surface",
+          "lift_item_back_upward"
+        ]
+      },
+      "Moving [something] and [something] so they collide with each other": {
+        "entities": [
+          "left_object",
+          "right_object",
+          "convergence_path"
+        ],
+        "sub_actions": [
+          "accelerate_objects_toward_center",
+          "guide_objects_along_convergence_path",
+          "impact_objects_at_midpoint"
+        ]
+      },
+      "Pretending to turn [something] upside down": {
+        "entities": [
+          "gripping_hand",
+          "target_object",
+          "inversion_axis"
+        ],
+        "sub_actions": [
+          "grasp_object_firmly",
+          "initiate_partial_rotation",
+          "reverse_rotation_to_original"
+        ]
+      },
+      "Showing [something] to the camera": {
+        "entities": [
+          "displayed_item",
+          "camera_lens",
+          "presenting_hand"
+        ],
+        "sub_actions": [
+          "orient_item_toward_lens",
+          "bring_item_into_focus_range",
+          "hold_item_steady_for_capture"
+        ]
+      },
+      "Dropping [something] onto [something]": {
+        "entities": [
+          "released_object",
+          "impact_surface",
+          "gravity_pull"
+        ],
+        "sub_actions": [
+          "position_object_above_surface",
+          "release_grip_completely",
+          "observe_object_strike_surface"
+        ]
+      },
+      "Pushing [something] so that it almost falls off but doesnt": {
+        "entities": [
+          "pushing_finger",
+          "tabletop_object",
+          "edge_threshold"
+        ],
+        "sub_actions": [
+          "apply_force_toward_edge",
+          "slide_object_to_boundary_limit",
+          "halt_movement_before_tipping"
+        ]
+      },
+      "Piling [something] up": {
+        "entities": [
+          "accumulating_items",
+          "central_column",
+          "stacking_hand"
+        ],
+        "sub_actions": [
+          "place_first_item_as_base",
+          "add_subsequent_items_vertically",
+          "adjust_alignment_for_stability"
+        ]
+      },
+      "Taking [one of many similar things on the table]": {
+        "entities": [
+          "selected_item",
+          "surrounding_items",
+          "grasping_fingers"
+        ],
+        "sub_actions": [
+          "identify_target_among_similar",
+          "isolate_fingers_around_target",
+          "lift_selected_item_clear"
+        ]
+      },
+      "Putting [something] in front of [something]": {
+        "entities": [
+          "foreground_item",
+          "background_reference",
+          "placement_hand"
+        ],
+        "sub_actions": [
+          "carry_item_toward_reference",
+          "position_item_in_foreground",
+          "release_item_in_front"
+        ]
+      },
+      "Laying [something] on the table on its side, not upright": {
+        "entities": [
+          "elongated_object",
+          "table_surface",
+          "lateral_orientation"
+        ],
+        "sub_actions": [
+          "rotate_object_to_horizontal",
+          "lower_object_to_table",
+          "settle_object_on_side"
+        ]
+      },
+      "Lifting a surface with [something] on it until it starts sliding down": {
+        "entities": [
+          "tilting_board",
+          "resting_object",
+          "lifting_edge"
+        ],
+        "sub_actions": [
+          "raise_board_edge_gradually",
+          "increase_incline_angle",
+          "allow_object_to_initiate_slide"
+        ]
+      },
+      "Poking [something] so it slightly moves": {
+        "entities": [
+          "index_finger",
+          "target_object",
+          "displacement_vector"
+        ],
+        "sub_actions": [
+          "extend_finger_toward_object",
+          "deliver_brief_impulse",
+          "observe_minor_position_shift"
+        ]
+      },
+      "Putting [something] into [something]": {
+        "entities": [
+          "inserted_item",
+          "receiving_container",
+          "guiding_hand"
+        ],
+        "sub_actions": [
+          "align_item_with_container_opening",
+          "lower_item_into_interior",
+          "seat_item_fully_inside"
+        ]
+      },
+      "Pulling [something] from right to left": {
+        "entities": [
+          "gripping_hand",
+          "target_object",
+          "horizontal_axis"
+        ],
+        "sub_actions": [
+          "secure_grip_on_object_right_side",
+          "draw_object_leftward_across_surface",
+          "stop_at_target_left_position"
+        ]
+      },
+      "Showing that [something] is empty": {
+        "entities": [
+          "open_container",
+          "interior_cavity",
+          "displaying_hand"
+        ],
+        "sub_actions": [
+          "orient_container_opening_toward_view",
+          "tilt_to_reveal_interior",
+          "hold_steady_to_confirm_void"
+        ]
+      },
+      "Spilling [something] behind [something]": {
+        "entities": [
+          "liquid_vessel",
+          "spilled_fluid",
+          "foreground_barrier"
+        ],
+        "sub_actions": [
+          "tilt_vessel_over_barrier_rear",
+          "pour_fluid_into_hidden_area",
+          "stop_flow_behind_barrier"
+        ]
+      },
+      "Letting [something] roll down a slanted surface": {
+        "entities": [
+          "rolling_sphere",
+          "inclined_ramp",
+          "release_point"
+        ],
+        "sub_actions": [
+          "position_sphere_at_ramp_apex",
+          "release_sphere_from_rest",
+          "track_descent_along_slope"
+        ]
+      },
+      "Holding [something] behind [something]": {
+        "entities": [
+          "concealed_object",
+          "foreground_shield",
+          "static_grip"
+        ],
+        "sub_actions": [
+          "position_object_behind_shield",
+          "maintain_grip_out_of_sight",
+          "keep_object_hidden_steadily"
+        ]
+      }
+    }'
+  BATCH_SIZE_PER_TASK: 8
+  CHECKPOINT_FILE_PATH: ""
+  EVAL_PERIOD: 2
+  NUM_FOLDS: 1
+
+AUGMENTATION:
+  COLOR_AUG: false
+  NO_RANDOM_ERASE: true
+  SUPPORT_QUERY_DIFF: true
+
+TEST:
+  ENABLE: true
+  DATASET: SSv2-Small
+  SHOT: [1, 5]
+  BATCH_SIZE: 1
+  CLASS_NAME: ['Twisting (wringing) [something] wet until water comes out', 'Poking a hole into [something soft]', 'Pretending to take [something] from [somewhere]', 'Putting [something] upright on the table', 'Poking a hole into [some substance]', 'Rolling [something] on a flat surface', 'Poking a stack of [something] so the stack collapses', 'Twisting [something]', '[Something] falling like a feather or paper', 'Putting [something] on the edge of [something] so it is not supported and falls down', 'Pushing [something] off of [something]', 'Dropping [something] into [something]', 'Letting [something] roll up a slanted surface, so it rolls back down', 'Pushing [something] with [something]', 'Opening [something]', 'Putting [something] on a surface', 'Taking [something] out of [something]', 'Spinning [something] that quickly stops spinning', 'Unfolding [something]', 'Moving [something] towards the camera', 'Putting [something] next to [something]', 'Scooping [something] up with [something]', 'Squeezing [something]', 'Failing to put [something] into [something] because [something] does not fit']
+  ACTION_TEXT: '{
+      "Twisting (wringing) [something] wet until water comes out": {
+        "entities": [
+          "wet_fabric",
+          "forearm_pronators",
+          "water_droplets"
+        ],
+        "sub_actions": [
+          "grip_wet_fabric_with_palms",
+          "rotate_forearms_in_opposite_directions",
+          "compress_fabric_to_extract_water"
+        ]
+      },
+      "Poking a hole into [something soft]": {
+        "entities": [
+          "pointed_stylus",
+          "soft_foam_target",
+          "index_finger_extensors"
+        ],
+        "sub_actions": [
+          "align_stylus_with_foam_surface",
+          "press_stylus_into_soft_foam",
+          "withdraw_stylus_from_created_cavity"
+        ]
+      },
+      "Pretending to take [something] from [somewhere]": {
+        "entities": [
+          "mimed_object",
+          "grasping_hand",
+          "target_surface"
+        ],
+        "sub_actions": [
+          "extend_grasping_hand_toward_target",
+          "simulate_finger_closure_around_mimed_object",
+          "retract_empty_hand_from_surface"
+        ]
+      },
+      "Putting [something] upright on the table": {
+        "entities": [
+          "cylindrical_object",
+          "tabletop_plane",
+          "wrist_supinators"
+        ],
+        "sub_actions": [
+          "orient_cylindrical_object_vertically",
+          "lower_object_toward_tabletop",
+          "release_grip_to_stabilize_upright_position"
+        ]
+      },
+      "Poking a hole into [some substance]": {
+        "entities": [
+          "rigid_probe",
+          "viscous_substance",
+          "thumb_flexors"
+        ],
+        "sub_actions": [
+          "position_rigid_probe_above_substance",
+          "drive_probe_into_viscous_material",
+          "extract_probe_leaving_void"
+        ]
+      },
+      "Rolling [something] on a flat surface": {
+        "entities": [
+          "spherical_item",
+          "horizontal_plane",
+          "palm_flexors"
+        ],
+        "sub_actions": [
+          "place_spherical_item_on_horizontal_plane",
+          "apply_tangential_force_with_palm",
+          "maintain_contact_while_item_translates"
+        ]
+      },
+      "Poking a stack of [something] so the stack collapses": {
+        "entities": [
+          "stacked_blocks",
+          "protruding_finger",
+          "base_support"
+        ],
+        "sub_actions": [
+          "align_finger_with_stack_midpoint",
+          "thrust_finger_into_stacked_blocks",
+          "observe_blocks_displace_from_base_support"
+        ]
+      },
+      "Twisting [something]": {
+        "entities": [
+          "elongated_object",
+          "bilateral_grip",
+          "shoulder_internal_rotators"
+        ],
+        "sub_actions": [
+          "secure_bilateral_grip_on_elongated_object",
+          "rotate_hands_in_counter_directions",
+          "sustain_torque_until_object_deforms"
+        ]
+      },
+      "[Something] falling like a feather or paper": {
+        "entities": [
+          "paper_sheet",
+          "air_resistance",
+          "floor_surface"
+        ],
+        "sub_actions": [
+          "release_paper_sheet_from_height",
+          "flutter_sheet_edges_against_air_resistance",
+          "settle_sheet_onto_floor_surface"
+        ]
+      },
+      "Putting [something] on the edge of [something] so it is not supported and falls down": {
+        "entities": [
+          "unstable_object",
+          "ledge_boundary",
+          "gravity_vector"
+        ],
+        "sub_actions": [
+          "slide_unstable_object_toward_ledge_boundary",
+          "position_object_past_support_rim",
+          "release_object_to_initiate_descent"
+        ]
+      },
+      "Pushing [something] off of [something]": {
+        "entities": [
+          "displaced_item",
+          "elevated_platform",
+          "palm_pushers"
+        ],
+        "sub_actions": [
+          "contact_displaced_item_with_palm",
+          "apply_horizontal_force_across_platform",
+          "guide_item_over_platform_edge"
+        ]
+      },
+      "Dropping [something] into [something]": {
+        "entities": [
+          "dropped_object",
+          "receptacle_opening",
+          "finger_releasers"
+        ],
+        "sub_actions": [
+          "align_dropped_object_above_receptacle",
+          "open_finger_releasers_to_free_object",
+          "watch_object_descend_into_container"
+        ]
+      },
+      "Letting [something] roll up a slanted surface, so it rolls back down": {
+        "entities": [
+          "spherical_ball",
+          "inclined_plane",
+          "propelling_hand"
+        ],
+        "sub_actions": [
+          "propel_spherical_ball_up_inclined_plane",
+          "decelerate_ball_at_ramp_apex",
+          "track_ball_descending_along_return_path"
+        ]
+      },
+      "Pushing [something] with [something]": {
+        "entities": [
+          "pushing_tool",
+          "target_mass",
+          "wrist_extensors"
+        ],
+        "sub_actions": [
+          "align_pushing_tool_against_target_mass",
+          "extend_wrist_extensors_to_apply_force",
+          "slide_target_mass_across_surface"
+        ]
+      },
+      "Opening [something]": {
+        "entities": [
+          "hinged_lid",
+          "latch_mechanism",
+          "thumb_abductors"
+        ],
+        "sub_actions": [
+          "disengage_latch_mechanism_with_thumb",
+          "pivot_hinged_lid_around_axis",
+          "fully_expose_container_interior"
+        ]
+      },
+      "Putting [something] on a surface": {
+        "entities": [
+          "manipulated_item",
+          "flat_workplane",
+          "digital_pinchers"
+        ],
+        "sub_actions": [
+          "transport_manipulated_item_over_workplane",
+          "lower_item_until_contact_flat_workplane",
+          "relax_digital_pinchers_to_secure_placement"
+        ]
+      },
+      "Taking [something] out of [something]": {
+        "entities": [
+          "enclosed_object",
+          "container_mouth",
+          "grasping_fingers"
+        ],
+        "sub_actions": [
+          "insert_grasping_fingers_into_container_mouth",
+          "secure_enclosed_object_with_fingertips",
+          "extract_object_through_container_mouth"
+        ]
+      },
+      "Spinning [something] that quickly stops spinning": {
+        "entities": [
+          "rotating_disc",
+          "high_friction_surface",
+          "flicking_fingers"
+        ],
+        "sub_actions": [
+          "impart_angular_velocity_with_flicking_fingers",
+          "observe_rotating_disc_on_high_friction_surface",
+          "halt_rotation_due_to_surface_drag"
+        ]
+      },
+      "Unfolding [something]": {
+        "entities": [
+          "creased_material",
+          "fold_lines",
+          "bilateral_hands"
+        ],
+        "sub_actions": [
+          "locate_primary_fold_lines_on_material",
+          "pull_bilateral_hands_apart_along_creases",
+          "flatten_material_to_full_extent"
+        ]
+      },
+      "Moving [something] towards the camera": {
+        "entities": [
+          "proximal_object",
+          "camera_lens",
+          "shoulder_flexors"
+        ],
+        "sub_actions": [
+          "grasp_proximal_object_with_hand",
+          "engage_shoulder_flexors_to_advance_object",
+          "bring_object_into_close_camera_lens_view"
+        ]
+      },
+      "Putting [something] next to [something]": {
+        "entities": [
+          "secondary_item",
+          "primary_reference",
+          "guiding_hand"
+        ],
+        "sub_actions": [
+          "transport_secondary_item_toward_primary_reference",
+          "align_guiding_hand_with_adjacent_zone",
+          "release_secondary_item_beside_primary_reference"
+        ]
+      },
+      "Scooping [something] up with [something]": {
+        "entities": [
+          "concave_utensil",
+          "loose_material",
+          "wrist_supinators"
+        ],
+        "sub_actions": [
+          "tilt_concave_utensil_into_loose_material",
+          "curl_wrist_supinators_to_lift_utensil",
+          "retain_material_within_concave_bowl"
+        ]
+      },
+      "Squeezing [something]": {
+        "entities": [
+          "compressible_target",
+          "palmar_arches",
+          "intrinsic_hand_muscles"
+        ],
+        "sub_actions": [
+          "enclose_compressible_target_with_palmar_arches",
+          "contract_intrinsic_hand_muscles_to_reduce_volume",
+          "maintain_pressure_until_target_deforms"
+        ]
+      },
+      "Failing to put [something] into [something] because [something] does not fit": {
+        "entities": [
+          "oversized_object",
+          "narrow_aperture",
+          "attempting_hand"
+        ],
+        "sub_actions": [
+          "align_oversized_object_with_narrow_aperture",
+          "press_attempting_hand_against_resistant_edges",
+          "withdraw_object_from_failed_insertion"
+        ]
+      }
+    }'
+  TEST_SET: val
+  NUM_ENSEMBLE_VIEWS: 1
+  SPATIAL_CROPS: cctltr
+  AUTOMATIC_MULTI_SCALE_TEST: false
+  UPLOAD_CLASSIFIER_RESULTS: true
+
+DATA:
+  DATA_ROOT_DIR: /data/nas_data/chenzw/dataset/dataset/somethingV2/videos/mp4/ # /root/rivermind-data/dataset/ssv2/mp4
+  ANNO_DIR: config/ssv2_small/
+  NUM_INPUT_FRAMES: 8
+  SAMPLING_RATE: 50
+  SAMPLING_UNIFORM: false
+  TRAIN_JITTER_SCALES: [256, 256]
+  MEAN: [0.48145466, 0.4578275, 0.40821073]
+  STD: [0.26862954, 0.26130258, 0.27577711]
+  TRAIN_CROP_SIZE: 224
+  TEST_CROP_SIZE: 224
+  TEST_SCALE: 256
+  TEST_CENTER_CROP: true
+  CLIP_INTERVAL: 8
+  FPS: 12
+  TARGET_FPS: 12
+
+LOG_PERIOD: 100
+SOLVER:
+  BASE_LR: 0.001
+  LR_POLICY: steps_with_relative_lrs
+  STEPS_ITER: 2000
+  STEPS: [0, 4, 6, 8]
+  LRS: [1, 0.1, 0.05, 0.01]
+  MAX_EPOCH: 10
+  MOMENTUM: 0.9
+  WEIGHT_DECAY: 5e-4
+  WARMUP_EPOCHS: 1
+  WARMUP_START_LR: 0.0002
+  OPTIM_METHOD: adam
+  DAMPENING: 0.0
+  NESTEROV: true
+
+ADAPTER:
+  NAME: ViT_CLIP_MM
+  PRETRAINED: ViT-B/16
+  WIDTH: 768
+  PATCH_SIZE: 16
+  LAYERS: 12
+  HEADS: 12
+  ADAPTER_SCALE: 0.25
+  EMBED_DIM: 512
+
+INIT_METHOD: tcp://localhost:1111
+NUM_GPUS: 1
+CUDA_VISIBLE_DEVICES: 0,
+OUTPUT_DIR: output/SSv2_Small/entities_motion_align_1s_4frame

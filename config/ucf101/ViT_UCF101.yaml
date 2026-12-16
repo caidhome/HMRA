@@ -1,0 +1,1191 @@
+_BASE: ../OTAM_base.yaml
+TASK_TYPE: few_shot_action
+RANDOM_SEED: 18
+SUPPORT_SHOT: 1
+TRAIN:
+  ENABLE: true
+  USE_CLASSIFICATION: true
+  USE_CLASSIFICATION_VALUE: 0.5
+  USE_ENTITIES_CLASSIFICATION: true
+  USE_ENTITIES_CLASSIFICATION_VALUE: 0.2
+  USE_MOTION_CLASSIFICATION: true
+  USE_MOTION_CLASSIFICATION_VALUE: 0.2
+  USE_ACTION_CLASSIFICATION: true
+  USE_ACTION_CLASSIFICATION_VALUE: 0.05
+  NUM_CLASS: 70
+  DATASET: UCF101
+  META_BATCH: true
+  WAY: 5
+  SHOT: 1
+  QUERY_PER_CLASS: 1
+  QUERY_PER_CLASS_TEST: 1
+  NUM_TRAIN_TASKS: 2400
+  NUM_TEST_TASKS: 10000
+  VAL_FRE_ITER: 1200
+  BATCH_SIZE: 1
+  CLASS_NAME: ['Apply Eye Makeup', 'Archery', 'Baby Crawling', 'Balance Beam', 'Band Marching', 'Baseball Pitch', 'Basketball', 'Basketball Dunk', 'Bench Press', 'Biking', 'Billiards', 'Blow DryHair', 'Body Weight Squats', 'Bowling', 'Boxing Punching Bag', 'Boxing Speed Bag', 'Breast Stroke', 'Brushing Teeth', 'Cricket Bowling', 'Drumming', 'Fencing', 'Field Hockey Penalty', 'Frisbee Catch', 'Front Crawl', 'Haircut', 'Hammering', 'Head Massage', 'Hula Hoop', 'Javelin Throw', 'Juggling Balls', 'Jumping Jack', 'Kayaking', 'Knitting', 'Long Jump', 'Lunges', 'Military Parade', 'Mixing', 'Mopping Floor', 'Nunchucks', 'Parallel Bars', 'Pizza Tossing', 'Playing Cello', 'Playing Dhol', 'Playing Flute', 'Playing Piano', 'Playing Sitar', 'Playing Tabla', 'Playing Violin', 'Pole Vault', 'Pull Ups', 'Push Ups', 'Rafting', 'Rope Climbing', 'Rowing', 'Shaving Beard', 'Skijet', 'Soccer Juggling', 'Soccer Penalty', 'Sumo Wrestling', 'Swing', 'Table Tennis Shot', 'Tai Chi', 'Throw Discus', 'Trampoline Jumping', 'Typing', 'Uneven Bars', 'Walking WithDog', 'Wall Pushups', 'Writing On Board', 'Yo Yo']
+  ACTION_TEXT: '{
+  "Apply Eye Makeup": {
+    "entities": [
+      "eyelid_skin",
+      "mascara_wand",
+      "orbicularis_oculi"
+    ],
+    "sub_actions": [
+      "position_mascara_wand_near_eyelid_skin",
+      "sweep_wand_across_eyelid_skin",
+      "retract_wand_from_orbicularis_oculi"
+    ]
+  },
+  "Archery": {
+    "entities": [
+      "bowstring",
+      "arrow_nock",
+      "latissimus_dorsi"
+    ],
+    "sub_actions": [
+      "draw_bowstring_with_arrow_nock",
+      "anchor_arrow_nock_at_cheek",
+      "release_bowstring_with_latissimus_dorsi"
+    ]
+  },
+  "Baby Crawling": {
+    "entities": [
+      "palmar_surfaces",
+      "knee_joints",
+      "quadriceps_femoris"
+    ],
+    "sub_actions": [
+      "extend_palmar_surfaces_forward",
+      "propel_knee_joints_upward",
+      "contract_quadriceps_femoris_to_advance"
+    ]
+  },
+  "Balance Beam": {
+    "entities": [
+      "metatarsal_phalanges",
+      "gymnastics_beam",
+      "tibialis_anterior"
+    ],
+    "sub_actions": [
+      "align_metatarsal_phalanges_on_gymnastics_beam",
+      "shift_weight_across_tibialis_anterior",
+      "stabilize_posture_on_gymnastics_beam"
+    ]
+  },
+  "Band Marching": {
+    "entities": [
+      "brass_instrument",
+      "marching_foot",
+      "rectus_femoris"
+    ],
+    "sub_actions": [
+      "raise_brass_instrument_to_marching_position",
+      "step_marching_foot_forward",
+      "coordinate_rectus_femoris_with_brass_instrument"
+    ]
+  },
+  "Baseball Pitch": {
+    "entities": [
+      "baseball",
+      "pitching_mound",
+      "rotator_cuff"
+    ],
+    "sub_actions": [
+      "windup_baseball_over_pitching_mound",
+      "accelerate_rotator_cuff_forward",
+      "release_baseball_from_rotator_cuff"
+    ]
+  },
+  "Basketball": {
+    "entities": [
+      "basketball",
+      "dribbling_hand",
+      "gastrocnemius"
+    ],
+    "sub_actions": [
+      "push_basketball_with_dribbling_hand",
+      "bounce_basketball_off_court",
+      "recover_basketball_with_gastrocnemius_stride"
+    ]
+  },
+  "Basketball Dunk": {
+    "entities": [
+      "basketball",
+      "hoop_rim",
+      "jump_leg"
+    ],
+    "sub_actions": [
+      "carry_basketball_toward_hoop_rim",
+      "plant_jump_leg_and_elevate_ball",
+      "force_ball_through_hoop_rim"
+    ]
+  },
+  "Bench Press": {
+    "entities": [
+      "barbell",
+      "pectoralis_major",
+      "bench_pad"
+    ],
+    "sub_actions": [
+      "lower_barbell_to_bench_pad",
+      "contract_pectoralis_major_upward",
+      "lockout_barbell_above_bench_pad"
+    ]
+  },
+  "Biking": {
+    "entities": [
+      "bicycle_pedal",
+      "quadriceps_femoris",
+      "handlebar_grip"
+    ],
+    "sub_actions": [
+      "press_bicycle_pedal_with_quadriceps_femoris",
+      "rotate_handlebar_grip_for_balance",
+      "recover_bicycle_pedal_upward"
+    ]
+  },
+  "Billiards": {
+    "entities": [
+      "cue_stick",
+      "cue_ball",
+      "wrist_flexors"
+    ],
+    "sub_actions": [
+      "align_cue_stick_with_cue_ball",
+      "draw_cue_stick_back_with_wrist_flexors",
+      "strike_cue_ball_with_cue_stick"
+    ]
+  },
+  "Blow DryHair": {
+    "entities": [
+      "hairdryer_nozzle",
+      "hair_strands",
+      "scalp_follicles"
+    ],
+    "sub_actions": [
+      "direct_hairdryer_nozzle_at_hair_strands",
+      "tumble_hair_strands_with_scalp_follicles",
+      "withdraw_hairdryer_nozzle_from_scalp_follicles"
+    ]
+  },
+  "Body Weight Squats": {
+    "entities": [
+      "gluteus_maximus",
+      "knee_joints",
+      "floor_surface"
+    ],
+    "sub_actions": [
+      "descend_knee_joints_toward_floor_surface",
+      "engage_gluteus_maximus_at_depth",
+      "extend_knee_joints_from_floor_surface"
+    ]
+  },
+  "Bowling": {
+    "entities": [
+      "bowling_ball",
+      "approach_lane",
+      "deltoid_muscle"
+    ],
+    "sub_actions": [
+      "swing_bowling_ball_back_on_approach_lane",
+      "slide_deltoid_muscle_forward",
+      "release_bowling_ball_down_approach_lane"
+    ]
+  },
+  "Boxing Punching Bag": {
+    "entities": [
+      "punching_bag",
+      "boxing_glove",
+      "triceps_brachii"
+    ],
+    "sub_actions": [
+      "chamber_boxing_glove_near_punching_bag",
+      "extend_triceps_brachii_into_punching_bag",
+      "retract_boxing_glove_from_punching_bag"
+    ]
+  },
+  "Boxing Speed Bag": {
+    "entities": [
+      "speed_bag",
+      "boxing_glove",
+      "forearm_pronators"
+    ],
+    "sub_actions": [
+      "tap_speed_bag_with_boxing_glove",
+      "rotate_forearm_pronators_for_rhythm",
+      "strike_speed_bag_with_boxing_glove"
+    ]
+  },
+  "Breast Stroke": {
+    "entities": [
+      "swimming_pool_water",
+      "pectoralis_major",
+      "frog_kick_legs"
+    ],
+    "sub_actions": [
+      "sweep_pectoralis_major_through_swimming_pool_water",
+      "retract_frog_kick_legs_underwater",
+      "glide_through_swimming_pool_water"
+    ]
+  },
+  "Brushing Teeth": {
+    "entities": [
+      "toothbrush_brush",
+      "dental_enamel",
+      "masseter_muscle"
+    ],
+    "sub_actions": [
+      "apply_toothbrush_brush_to_dental_enamel",
+      "oscillate_toothbrush_brush_across_dental_enamel",
+      "rinse_toothbrush_brush_from_masseter_muscle"
+    ]
+  },
+  "Cricket Bowling": {
+    "entities": [
+      "cricket_ball",
+      "bowling_crease",
+      "shoulder_rotators"
+    ],
+    "sub_actions": [
+      "run_up_to_bowling_crease",
+      "rotate_shoulder_rotators_overhead",
+      "deliver_cricket_ball_from_bowling_crease"
+    ]
+  },
+  "Drumming": {
+    "entities": [
+      "drumstick_tip",
+      "snare_drum_head",
+      "wrist_extensors"
+    ],
+    "sub_actions": [
+      "raise_drumstick_tip_above_snare_drum_head",
+      "strike_snare_drum_head_with_drumstick_tip",
+      "rebound_drumstick_tip_with_wrist_extensors"
+    ]
+  },
+  "Fencing": {
+    "entities": [
+      "foil_blade",
+      "fencing_mask",
+      "lunge_quadriceps"
+    ],
+    "sub_actions": [
+      "extend_foil_blade_toward_fencing_mask",
+      "drive_lunge_quadriceps_forward",
+      "parry_foil_blade_from_fencing_mask"
+    ]
+  },
+  "Field Hockey Penalty": {
+    "entities": [
+      "hockey_stick",
+      "penalty_spot",
+      "goalkeeper_gloves"
+    ],
+    "sub_actions": [
+      "align_hockey_stick_at_penalty_spot",
+      "drag_hockey_stick_across_penalty_spot",
+      "strike_past_goalkeeper_gloves_with_hockey_stick"
+    ]
+  },
+  "Frisbee Catch": {
+    "entities": [
+      "flying_disc",
+      "palmar_grasp",
+      "shoulder_abductors"
+    ],
+    "sub_actions": [
+      "track_flying_disc_with_shoulder_abductors",
+      "extend_palmar_grasp_toward_flying_disc",
+      "secure_flying_disc_with_palmar_grasp"
+    ]
+  },
+  "Front Crawl": {
+    "entities": [
+      "swimming_pool_water",
+      "latissimus_dorsi",
+      "flutter_kick_ankles"
+    ],
+    "sub_actions": [
+      "reach_latissimus_dorsi_into_swimming_pool_water",
+      "pull_latissimus_dorsi_through_swimming_pool_water",
+      "flutter_kick_ankles_for_propulsion"
+    ]
+  },
+  "Haircut": {
+    "entities": [
+      "scissor_blades",
+      "hair_strands",
+      "comb_teeth"
+    ],
+    "sub_actions": [
+      "section_hair_strands_with_comb_teeth",
+      "close_scissor_blades_across_hair_strands",
+      "trim_hair_strands_with_scissor_blades"
+    ]
+  },
+  "Hammering": {
+    "entities": [
+      "hammer_head",
+      "nail_shank",
+      "forearm_flexors"
+    ],
+    "sub_actions": [
+      "raise_hammer_head_above_nail_shank",
+      "accelerate_hammer_head_with_forearm_flexors",
+      "strike_nail_shank_with_hammer_head"
+    ]
+  },
+  "Head Massage": {
+    "entities": [
+      "fingertip_pads",
+      "scalp_tissue",
+      "temporalis_muscle"
+    ],
+    "sub_actions": [
+      "place_fingertip_pads_on_scalp_tissue",
+      "knead_scalp_tissue_with_fingertip_pads",
+      "release_fingertip_pads_from_temporalis_muscle"
+    ]
+  },
+  "Hula Hoop": {
+    "entities": [
+      "hula_hoop_rim",
+      "hip_abductors",
+      "waist_circumference"
+    ],
+    "sub_actions": [
+      "initiate_hula_hoop_rim_at_waist_circumference",
+      "oscillate_hip_abductors_to_spin_hula_hoop_rim",
+      "maintain_hula_hoop_rim_rotation_at_waist_circumference"
+    ]
+  },
+  "Javelin Throw": {
+    "entities": [
+      "javelin_shaft",
+      "throwing_arc",
+      "core_obliques"
+    ],
+    "sub_actions": [
+      "run_up_to_throwing_arc",
+      "rotate_core_obliques_with_javelin_shaft",
+      "release_javelin_shaft_from_throwing_arc"
+    ]
+  },
+  "Juggling Balls": {
+    "entities": [
+      "juggling_balls",
+      "palmar_cup",
+      "wrist_supinators"
+    ],
+    "sub_actions": [
+      "toss_juggling_balls_with_palmar_cup",
+      "rotate_wrist_supinators_for_trajectory",
+      "catch_juggling_balls_with_palmar_cup"
+    ]
+  },
+  "Jumping Jack": {
+    "entities": [
+      "deltoid_muscles",
+      "hip_abductors",
+      "floor_surface"
+    ],
+    "sub_actions": [
+      "jump_from_floor_surface",
+      "raise_deltoid_muscles_and_spread_hip_abductors",
+      "land_on_floor_surface_with_deltoid_muscles"
+    ]
+  },
+  "Kayaking": {
+    "entities": [
+      "kayak_paddle_blade",
+      "kayak_cockpit",
+      "latissimus_dorsi"
+    ],
+    "sub_actions": [
+      "insert_kayak_paddle_blade_into_water",
+      "pull_kayak_paddle_blade_with_latissimus_dorsi",
+      "recover_kayak_paddle_blade_from_kayak_cockpit"
+    ]
+  },
+  "Knitting": {
+    "entities": [
+      "knitting_needles",
+      "yarn_loop",
+      "finger_flexors"
+    ],
+    "sub_actions": [
+      "insert_knitting_needles_into_yarn_loop",
+      "wrap_yarn_loop_with_finger_flexors",
+      "pull_yarn_loop_through_knitting_needles"
+    ]
+  },
+  "Long Jump": {
+    "entities": [
+      "takeoff_board",
+      "sand_pit",
+      "gastrocnemius"
+    ],
+    "sub_actions": [
+      "sprint_toward_takeoff_board",
+      "plant_gastrocnemius_on_takeoff_board",
+      "land_in_sand_pit_with_gastrocnemius"
+    ]
+  },
+  "Lunges": {
+    "entities": [
+      "front_knee",
+      "rear_heel",
+      "gluteus_medius"
+    ],
+    "sub_actions": [
+      "step_forward_with_front_knee",
+      "lower_rear_heel_toward_floor",
+      "engage_gluteus_medius_to_return"
+    ]
+  },
+  "Military Parade": {
+    "entities": [
+      "marching_boots",
+      "rifle_stock",
+      "rectus_abdominis"
+    ],
+    "sub_actions": [
+      "snap_marching_boots_to_attention",
+      "swing_rifle_stock_with_rectus_abdominis",
+      "march_marching_boots_in_unison"
+    ]
+  },
+  "Mixing": {
+    "entities": [
+      "mixing_bowl",
+      "whisk_wires",
+      "wrist_pronators"
+    ],
+    "sub_actions": [
+      "submerge_whisk_wires_into_mixing_bowl",
+      "rotate_wrist_pronators_to_agitate_mixing_bowl",
+      "lift_whisk_wires_from_mixing_bowl"
+    ]
+  },
+  "Mopping Floor": {
+    "entities": [
+      "mop_head",
+      "floor_tiles",
+      "shoulder_extensors"
+    ],
+    "sub_actions": [
+      "dip_mop_head_into_bucket",
+      "push_mop_head_across_floor_tiles",
+      "pull_mop_head_with_shoulder_extensors"
+    ]
+  },
+  "Nunchucks": {
+    "entities": [
+      "nunchaku_sticks",
+      "connecting_chain",
+      "wrist_rotators"
+    ],
+    "sub_actions": [
+      "grip_nunchaku_sticks_with_wrist_rotators",
+      "swing_nunchaku_sticks_via_connecting_chain",
+      "catch_nunchaku_sticks_with_wrist_rotators"
+    ]
+  },
+  "Parallel Bars": {
+    "entities": [
+      "parallel_bar_rails",
+      "triceps_brachii",
+      "shoulder_girdle"
+    ],
+    "sub_actions": [
+      "mount_parallel_bar_rails_with_shoulder_girdle",
+      "lower_body_with_triceps_brachii",
+      "press_up_on_parallel_bar_rails"
+    ]
+  },
+  "Pizza Tossing": {
+    "entities": [
+      "pizza_dough",
+      "flour_dusted_hands",
+      "wrist_flexors"
+    ],
+    "sub_actions": [
+      "stretch_pizza_dough_with_flour_dusted_hands",
+      "toss_pizza_dough_with_wrist_flexors",
+      "catch_pizza_dough_with_flour_dusted_hands"
+    ]
+  },
+  "Playing Cello": {
+    "entities": [
+      "cello_bow",
+      "cello_strings",
+      "left_hand_fingers"
+    ],
+    "sub_actions": [
+      "draw_cello_bow_across_cello_strings",
+      "press_left_hand_fingers_on_cello_strings",
+      "vibrate_cello_bow_on_cello_strings"
+    ]
+  },
+  "Playing Dhol": {
+    "entities": [
+      "dhol_drum_shell",
+      "bass_stick",
+      "treble_hand"
+    ],
+    "sub_actions": [
+      "strike_dhol_drum_shell_with_bass_stick",
+      "slap_dhol_drum_shell_with_treble_hand",
+      "alternate_bass_stick_and_treble_hand"
+    ]
+  },
+  "Playing Flute": {
+    "entities": [
+      "flute_mouthpiece",
+      "finger_holes",
+      "diaphragm_muscle"
+    ],
+    "sub_actions": [
+      "blow_across_flute_mouthpiece_with_diaphragm_muscle",
+      "cover_finger_holes_with_fingers",
+      "modulate_airflow_through_flute_mouthpiece"
+    ]
+  },
+  "Playing Piano": {
+    "entities": [
+      "piano_keys",
+      "finger_pads",
+      "wrist_extensors"
+    ],
+    "sub_actions": [
+      "position_finger_pads_over_piano_keys",
+      "press_piano_keys_with_finger_pads",
+      "lift_finger_pads_with_wrist_extensors"
+    ]
+  },
+  "Playing Sitar": {
+    "entities": [
+      "sitar_strings",
+      "mizrab_plectrum",
+      "fretting_fingers"
+    ],
+    "sub_actions": [
+      "pluck_sitar_strings_with_mizrab_plectrum",
+      "press_fretting_fingers_on_sitar_strings",
+      "slide_mizrab_plectrum_across_sitar_strings"
+    ]
+  },
+  "Playing Tabla": {
+    "entities": [
+      "tabla_drum_head",
+      "bayan_bass",
+      "dayan_treble"
+    ],
+    "sub_actions": [
+      "strike_dayan_treble_with_fingers",
+      "press_bayan_bass_with_palm",
+      "alternate_dayan_treble_and_bayan_bass"
+    ]
+  },
+  "Playing Violin": {
+    "entities": [
+      "violin_bow",
+      "violin_strings",
+      "chin_rest"
+    ],
+    "sub_actions": [
+      "draw_violin_bow_across_violin_strings",
+      "press_violin_strings_with_fingers",
+      "anchor_violin_on_chin_rest"
+    ]
+  },
+  "Pole Vault": {
+    "entities": [
+      "vaulting_pole",
+      "crossbar",
+      "grip_hands"
+    ],
+    "sub_actions": [
+      "plant_vaulting_pole_in_box",
+      "swing_body_over_crossbar_with_grip_hands",
+      "clear_crossbar_with_vaulting_pole"
+    ]
+  },
+  "Pull Ups": {
+    "entities": [
+      "pull_up_bar",
+      "latissimus_dorsi",
+      "biceps_brachii"
+    ],
+    "sub_actions": [
+      "hang_from_pull_up_bar",
+      "contract_latissimus_dorsi_and_biceps_brachii",
+      "lower_body_from_pull_up_bar"
+    ]
+  },
+  "Push Ups": {
+    "entities": [
+      "floor_surface",
+      "pectoralis_major",
+      "triceps_brachii"
+    ],
+    "sub_actions": [
+      "lower_body_toward_floor_surface",
+      "contract_pectoralis_major_and_triceps_brachii",
+      "extend_arms_from_floor_surface"
+    ]
+  },
+  "Rafting": {
+    "entities": [
+      "raft_paddle",
+      "whitewater_current",
+      "core_stabilizers"
+    ],
+    "sub_actions": [
+      "dip_raft_paddle_into_whitewater_current",
+      "pull_raft_paddle_with_core_stabilizers",
+      "recover_raft_paddle_from_whitewater_current"
+    ]
+  },
+  "Rope Climbing": {
+    "entities": [
+      "climbing_rope",
+      "hand_grip",
+      "adductor_muscles"
+    ],
+    "sub_actions": [
+      "grasp_climbing_rope_with_hand_grip",
+      "wrap_adductor_muscles_around_climbing_rope",
+      "ascend_climbing_rope_with_hand_grip"
+    ]
+  },
+  "Rowing": {
+    "entities": [
+      "rowing_oar",
+      "oarlock",
+      "quadriceps_femoris"
+    ],
+    "sub_actions": [
+      "catch_rowing_oar_in_water",
+      "drive_quadriceps_femoris_against_oarlock",
+      "feather_rowing_oar_from_water"
+    ]
+  },
+  "Shaving Beard": {
+    "entities": [
+      "razor_blade",
+      "facial_hair",
+      "mandible_skin"
+    ],
+    "sub_actions": [
+      "apply_razor_blade_to_facial_hair",
+      "glide_razor_blade_across_mandible_skin",
+      "rinse_razor_blade_from_facial_hair"
+    ]
+  },
+  "Skijet": {
+    "entities": [
+      "ski_jetski_handlebars",
+      "water_spray",
+      "core_obliques"
+    ],
+    "sub_actions": [
+      "grip_ski_jetski_handlebars",
+      "lean_core_obliques_into_turn",
+      "accelerate_water_spray_with_ski_jetski_handlebars"
+    ]
+  },
+  "Soccer Juggling": {
+    "entities": [
+      "soccer_ball",
+      "instep_foot",
+      "knee_extensors"
+    ],
+    "sub_actions": [
+      "lift_soccer_ball_with_instep_foot",
+      "extend_knee_extensors_to_control_soccer_ball",
+      "cushion_soccer_ball_with_instep_foot"
+    ]
+  },
+  "Soccer Penalty": {
+    "entities": [
+      "penalty_spot",
+      "soccer_ball",
+      "striking_foot"
+    ],
+    "sub_actions": [
+      "approach_soccer_ball_at_penalty_spot",
+      "swing_striking_foot_toward_soccer_ball",
+      "strike_soccer_ball_from_penalty_spot"
+    ]
+  },
+  "Sumo Wrestling": {
+    "entities": [
+      "dohyo_ring",
+      "opponent_gi",
+      "quadriceps_femoris"
+    ],
+    "sub_actions": [
+      "crouch_in_dohyo_ring",
+      "grasp_opponent_gi_with_hands",
+      "drive_quadriceps_femoris_into_opponent_gi"
+    ]
+  },
+  "Swing": {
+    "entities": [
+      "swing_chains",
+      "swing_seat",
+      "hip_flexors"
+    ],
+    "sub_actions": [
+      "pump_hip_flexors_on_swing_seat",
+      "extend_swing_chains_forward",
+      "retract_swing_chains_with_hip_flexors"
+    ]
+  },
+  "Table Tennis Shot": {
+    "entities": [
+      "table_tennis_paddle",
+      "ping_pong_ball",
+      "wrist_flexors"
+    ],
+    "sub_actions": [
+      "prepare_table_tennis_paddle_for_ping_pong_ball",
+      "strike_ping_pong_ball_with_table_tennis_paddle",
+      "snap_wrist_flexors_after_ping_pong_ball"
+    ]
+  },
+  "Tai Chi": {
+    "entities": [
+      "center_of_gravity",
+      "wrist_joints",
+      "diaphragm_breathing"
+    ],
+    "sub_actions": [
+      "shift_center_of_gravity_slowly",
+      "rotate_wrist_joints_in_circles",
+      "coordinate_diaphragm_breathing_with_center_of_gravity"
+    ]
+  },
+  "Throw Discus": {
+    "entities": [
+      "discus_plate",
+      "throwing_circle",
+      "oblique_muscles"
+    ],
+    "sub_actions": [
+      "wind_up_discus_plate_in_throwing_circle",
+      "rotate_oblique_muscles_with_discus_plate",
+      "release_discus_plate_from_throwing_circle"
+    ]
+  },
+  "Trampoline Jumping": {
+    "entities": [
+      "trampoline_mat",
+      "achilles_tendon",
+      "knee_joints"
+    ],
+    "sub_actions": [
+      "compress_trampoline_mat_with_knee_joints",
+      "extend_achilles_tendon_off_trampoline_mat",
+      "land_on_trampoline_mat_with_knee_joints"
+    ]
+  },
+  "Typing": {
+    "entities": [
+      "keyboard_keys",
+      "fingertip_pads",
+      "wrist_extensors"
+    ],
+    "sub_actions": [
+      "hover_fingertip_pads_over_keyboard_keys",
+      "press_keyboard_keys_with_fingertip_pads",
+      "retract_fingertip_pads_with_wrist_extensors"
+    ]
+  },
+  "Uneven Bars": {
+    "entities": [
+      "high_bar",
+      "low_bar",
+      "shoulder_girdle"
+    ],
+    "sub_actions": [
+      "swing_from_low_bar_to_high_bar",
+      "grip_high_bar_with_shoulder_girdle",
+      "dismount_from_high_bar"
+    ]
+  },
+  "Walking WithDog": {
+    "entities": [
+      "dog_leash",
+      "canine_paws",
+      "human_stride"
+    ],
+    "sub_actions": [
+      "hold_dog_leash_with_hand",
+      "match_human_stride_with_canine_paws",
+      "guide_dog_leash_forward"
+    ]
+  },
+  "Wall Pushups": {
+    "entities": [
+      "wall_surface",
+      "pectoralis_major",
+      "triceps_brachii"
+    ],
+    "sub_actions": [
+      "lean_toward_wall_surface",
+      "contract_pectoralis_major_and_triceps_brachii",
+      "push_away_from_wall_surface"
+    ]
+  },
+  "Writing On Board": {
+    "entities": [
+      "whiteboard_marker",
+      "board_surface",
+      "finger_flexors"
+    ],
+    "sub_actions": [
+      "position_whiteboard_marker_on_board_surface",
+      "trace_characters_with_whiteboard_marker",
+      "lift_whiteboard_marker_from_board_surface"
+    ]
+  },
+  "Yo Yo": {
+    "entities": [
+      "yo_yo_string",
+      "yo_yo_body",
+      "wrist_flexors"
+    ],
+    "sub_actions": [
+      "release_yo_yo_body_down_yo_yo_string",
+      "snap_wrist_flexors_to_rewind_yo_yo_string",
+      "catch_yo_yo_body_with_wrist_flexors"
+    ]
+  }
+}'
+  BATCH_SIZE_PER_TASK: 8
+  CHECKPOINT_FILE_PATH: ""
+  EVAL_PERIOD: 2
+  NUM_FOLDS: 1
+
+AUGMENTATION:
+  COLOR_AUG: false
+  NO_RANDOM_ERASE: true
+  SUPPORT_QUERY_DIFF: true
+
+TEST:
+  ENABLE: true
+  DATASET: UCF101
+  SHOT: [1, 5]
+  BATCH_SIZE: 1
+  CLASS_NAME: [ 'Blowing Candles', 'Clean And Jerk', 'Cliff Diving', 'Cutting in Kitchen', 'Diving', 'Floor Gymnastics', 'Golf Swing', 'Handstand Walking', 'Horse Race', 'Ice Dancing', 'Jump Rope', 'Pommel Horse', 'Punch', 'Rock Climbing Indoor', 'Salsa Spin', 'Skiing', 'Sky Diving', 'Still Rings', 'Surfing', 'Tennis Swing', 'Volleyball Spiking' ]
+  ACTION_TEXT: '{
+  "Blowing Candles": {
+    "entities": [
+      "candle_flames",
+      "orbicularis_oris",
+      "diaphragm"
+    ],
+    "sub_actions": [
+      "contract_diaphragm_and_purse_orbicularis_oris",
+      "direct_exhaled_air_stream_at_candle_flames",
+      "extinguish_candle_flames_with_exhalation"
+    ]
+  },
+  "Clean And Jerk": {
+    "entities": [
+      "barbell",
+      "quadriceps",
+      "triceps_brachii"
+    ],
+    "sub_actions": [
+      "pull_barbell_from_floor_to_clavicles",
+      "dip_and_drive_barbell_overhead",
+      "lockout_elbows_and_stabilize_barbell"
+    ]
+  },
+  "Cliff Diving": {
+    "entities": [
+      "cliff_edge",
+      "rectus_abdominis",
+      "water_surface"
+    ],
+    "sub_actions": [
+      "step_off_cliff_edge_and_initiate_descent",
+      "tuck_rectus_abdominis_during_freefall",
+      "extend_body_and_penetrate_water_surface"
+    ]
+  },
+  "Cutting in Kitchen": {
+    "entities": [
+      "chef_knife",
+      "cutting_board",
+      "flexor_digitorum"
+    ],
+    "sub_actions": [
+      "position_food_on_cutting_board",
+      "draw_chef_knife_through_ingredients",
+      "release_flexor_digitorum_and_clear_board"
+    ]
+  },
+  "Diving": {
+    "entities": [
+      "springboard",
+      "gastrocnemius",
+      "pool_water"
+    ],
+    "sub_actions": [
+      "bounce_on_springboard_and_initiate_takeoff",
+      "contract_gastrocnemius_and_rotate_in_air",
+      "enter_pool_water_with_streamlined_body"
+    ]
+  },
+  "Floor Gymnastics": {
+    "entities": [
+      "gymnastics_mat",
+      "gluteus_maximus",
+      "shoulder_girdle"
+    ],
+    "sub_actions": [
+      "sprint_across_gymnastics_mat",
+      "engage_gluteus_maximus_and_execute_tumble",
+      "land_on_feet_and_stabilize_shoulders"
+    ]
+  },
+  "Golf Swing": {
+    "entities": [
+      "golf_club",
+      "oblique_muscles",
+      "golf_ball"
+    ],
+    "sub_actions": [
+      "rotate_torso_and_raise_golf_club",
+      "contract_oblique_muscles_and_accelerate_clubhead",
+      "strike_golf_ball_and_follow_through"
+    ]
+  },
+  "Handstand Walking": {
+    "entities": [
+      "palmar_fascia",
+      "deltoids",
+      "floor_surface"
+    ],
+    "sub_actions": [
+      "kick_up_and_balance_on_palmar_fascia",
+      "shift_weight_and_alternate_deltoid_support",
+      "propel_body_across_floor_surface"
+    ]
+  },
+  "Horse Race": {
+    "entities": [
+      "thoroughbred",
+      "saddle",
+      "adductor_magnus"
+    ],
+    "sub_actions": [
+      "mount_thoroughbred_and_settle_into_saddle",
+      "engage_adductor_magnus_and_cue_acceleration",
+      "maintain_balance_and_gallop_along_race_track"
+    ]
+  },
+  "Ice Dancing": {
+    "entities": [
+      "ice_blades",
+      "partner_torso",
+      "quadriceps"
+    ],
+    "sub_actions": [
+      "glide_on_ice_blades_and_initiate_hold",
+      "coordinate_quadriceps_and_rotate_with_partner_torso",
+      "execute_spin_and_extend_ice_blades"
+    ]
+  },
+  "Jump Rope": {
+    "entities": [
+      "jump_rope",
+      "gastrocnemius",
+      "wrist_flexors"
+    ],
+    "sub_actions": [
+      "position_jump_rope_behind_calves",
+      "rotate_jump_rope_with_wrist_flexors",
+      "contract_gastrocnemius_and_clear_rope"
+    ]
+  },
+  "Pommel Horse": {
+    "entities": [
+      "pommel_horse",
+      "triceps_brachii",
+      "hip_flexors"
+    ],
+    "sub_actions": [
+      "mount_pommel_horse_and_grip_handles",
+      "swing_legs_using_hip_flexors",
+      "support_bodyweight_with_triceps_brachii"
+    ]
+  },
+  "Punch": {
+    "entities": [
+      "boxing_glove",
+      "rectus_abdominis",
+      "opponent_guard"
+    ],
+    "sub_actions": [
+      "rotate_torso_and_cock_rectus_abdominis",
+      "extend_arm_and_drive_boxing_glove_forward",
+      "impact_opponent_guard_and_retract_fist"
+    ]
+  },
+  "Rock Climbing Indoor": {
+    "entities": [
+      "climbing_hold",
+      "flexor_digitorum",
+      "climbing_wall"
+    ],
+    "sub_actions": [
+      "grip_climbing_hold_with_flexor_digitorum",
+      "pull_bodyweight_up_climbing_wall",
+      "reach_and_secure_next_climbing_hold"
+    ]
+  },
+  "Salsa Spin": {
+    "entities": [
+      "dance_floor",
+      "latissimus_dorsi",
+      "partner_hand"
+    ],
+    "sub_actions": [
+      "establish_frame_and_grip_partner_hand",
+      "pivot_on_dance_floor_and_rotate_latissimus_dorsi",
+      "complete_spin_and_release_partner_hand"
+    ]
+  },
+  "Skiing": {
+    "entities": [
+      "ski_edges",
+      "tibialis_anterior",
+      "snow_slope"
+    ],
+    "sub_actions": [
+      "lean_into_ski_edges_and_initiate_turn",
+      "flex_tibialis_anterior_and_carve_snow_slope",
+      "maintain_edge_pressure_and_glide_downhill"
+    ]
+  },
+  "Sky Diving": {
+    "entities": [
+      "parachute_canopy",
+      "rectus_abdominis",
+      "atmosphere"
+    ],
+    "sub_actions": [
+      "exit_aircraft_and_deploy_parachute_canopy",
+      "stabilize_body_with_rectus_abdominis",
+      "descend_through_atmosphere_and_prepare_landing"
+    ]
+  },
+  "Still Rings": {
+    "entities": [
+      "gymnastic_rings",
+      "pectoralis_major",
+      "shoulder_girdle"
+    ],
+    "sub_actions": [
+      "grip_gymnastic_rings_and_initiate_support",
+      "engage_pectoralis_major_and_hold_static_position",
+      "stabilize_shoulder_girdle_and_control_descent"
+    ]
+  },
+  "Surfing": {
+    "entities": [
+      "surfboard",
+      "gastrocnemius",
+      "ocean_wave"
+    ],
+    "sub_actions": [
+      "paddle_and_pop_up_on_surfboard",
+      "balance_with_gastrocnemius_and_ridge_ocean_wave",
+      "carve_turn_and_exit_ocean_wave"
+    ]
+  },
+  "Tennis Swing": {
+    "entities": [
+      "tennis_racket",
+      "forearm_pronators",
+      "tennis_ball"
+    ],
+    "sub_actions": [
+      "rotate_torso_and_load_forearm_pronators",
+      "accelerate_tennis_racket_and_strike_tennis_ball",
+      "follow_through_and_reset_forearm_pronators"
+    ]
+  },
+  "Volleyball Spiking": {
+    "entities": [
+      "volleyball",
+      "deltoids",
+      "net_tape"
+    ],
+    "sub_actions": [
+      "approach_net_and_elevate_body",
+      "draw_back_arm_and_contract_deltoids",
+      "strike_volleyball_over_net_tape"
+    ]
+  }
+}'
+  TEST_SET: val
+  NUM_ENSEMBLE_VIEWS: 1
+  SPATIAL_CROPS: cctltr
+  AUTOMATIC_MULTI_SCALE_TEST: false
+  UPLOAD_CLASSIFIER_RESULTS: true
+
+DATA:
+  DATA_ROOT_DIR: /data/nas_data/chenzw/dataset/dataset/UCF101  #/root/rivermind-fs/dataset/ucf #
+  ANNO_DIR: config/ucf101/
+  NUM_INPUT_FRAMES: 12
+  SAMPLING_RATE: 50
+  SAMPLING_UNIFORM: false
+  TRAIN_JITTER_SCALES: [256, 256]
+  MEAN: [0.48145466, 0.4578275, 0.40821073]
+  STD: [0.26862954, 0.26130258, 0.27577711]
+  TRAIN_CROP_SIZE: 224
+  TEST_CROP_SIZE: 224
+  TEST_SCALE: 256
+  TEST_CENTER_CROP: true
+  CLIP_INTERVAL: 8
+  FPS: 12
+  TARGET_FPS: 12
+
+LOG_PERIOD: 100
+SOLVER:
+  BASE_LR: 0.0005
+  LR_POLICY: steps_with_relative_lrs
+  STEPS_ITER: 120
+  STEPS: [0, 5, 7, 9]
+  LRS: [1, 0.1, 0.05, 0.01]
+  MAX_EPOCH: 10
+  MOMENTUM: 0.9
+  WEIGHT_DECAY: 5e-4
+  WARMUP_EPOCHS: 1
+  WARMUP_START_LR: 0.0001
+  OPTIM_METHOD: adam
+  DAMPENING: 0.0
+  NESTEROV: true
+
+ADAPTER:
+  NAME: ViT_CLIP_MM
+  PRETRAINED: ViT-B/16
+  WIDTH: 768
+  PATCH_SIZE: 16
+  LAYERS: 12
+  HEADS: 12
+  ADAPTER_SCALE: 0.125
+  EMBED_DIM: 512
+
+INIT_METHOD: tcp://localhost:1111
+NUM_GPUS: 1
+CUDA_VISIBLE_DEVICES: 1,
+OUTPUT_DIR: output/UCF101/entities_motion_align_1s_12frame
