@@ -28,42 +28,21 @@ Install dependencies:
 
 HMRA is evaluated on UCF101, HMDB51, Kinetics, and Something-Something V2.
 
-Download the datasets from their official sources, follow the preprocessing and class splits described in the paper, and configure the dataset paths in [configuration file].
+Download the following datasets from their original source and put them into [data](./data/) folder.
 
-Prepare the CLIP checkpoint and precomputed entity/sub-action text features as described in [preparation instructions].
+- [SSv2](https://www.qualcomm.com/developer/software/something-something-v-2-dataset) (which is the original dataset of both the SSv2-full and SSv2-small datasets)
+- [Kinetics-400](https://github.com/Showmax/kinetics-downloader) (which is the original dataset of the Kinetics-100 dataset)
+- [HMDB51](https://serre-lab.clps.brown.edu/resource/hmdb-a-large-human-motion-database/#Downloads)
+- [UCF101](https://www.crcv.ucf.edu/data/UCF101.php)
 
 ## Training and Evaluation
 
 Training:
 
-    [training command]
+    pyton runs/run.py --cfg [config_file]
 
-Evaluation:
-
-    [evaluation command]
-
-## Results
-
-Accuracy (%) under the 5-way 1-shot setting:
-
-| Dataset | Accuracy |
-|---------|----------|
-| UCF101 | 98.8 |
-| HMDB51 | 86.5 |
-| Kinetics | 94.9 |
-| SSv2-Small | 67.4 |
-| SSv2-Full | 76.1 |
-
-## Citation
-
-If you find this work useful, please cite our paper.
-
-[Add the BibTeX entry when publication or preprint information is available.]
 
 ## Acknowledgments
 
-This project builds on CLIP and related few-shot action recognition research. Please also acknowledge the upstream repositories used in this implementation.
+This project builds on [CLIP-FSAR](https://github.com/alibaba-mmai-research/CLIP-FSAR) and related few-shot action recognition research. Please also acknowledge the upstream repositories used in this implementation.
 
-## License
-
-[Specify the repository license and any applicable third-party restrictions.]
