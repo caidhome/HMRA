@@ -6,6 +6,8 @@ HMRA uses LLM-generated entity and sub-action descriptions to guide spatial and 
 
 ## Overview
 
+![teaser](grad_cam/model.png)
+
 Built on a frozen CLIP visual backbone, HMRA includes three modules:
 
 - **Entity-Aware Spatial Adapter (ESA):** incorporates entity semantics to emphasize action-relevant regions.
